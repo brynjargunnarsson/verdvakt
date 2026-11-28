@@ -6,14 +6,14 @@
   "chase-2-plus-mips-skidahjalmur-m2d4": "2026-11-28T19:26:26.871Z",
   "milwaukee-hjolsog-wfso": "2026-11-28T20:32:03.559Z",
   "hoka-clifton-herra-40-2-3-fyy6": "2026-11-28T18:01:35.095Z",
-  "kitchenaid-artisan-6eex": "2026-11-27T22:11:22.113Z",
+  "kitchenaid-artisan-6eex": "2026-11-28T23:00:22.292Z",
   "kenwood-kmix-4ngi": "2026-11-27T23:11:56.616Z"
  },
  "lastSaleScan": {
   "elko.is": "2026-11-28T19:58:40.342Z",
   "kd.is": "2026-11-28T14:55:13.769Z",
   "computer.is": "2026-11-28T14:55:15.173Z",
-  "www.ormsson.is": "2026-11-28T18:55:50.799Z",
+  "www.ormsson.is": "2026-11-28T22:50:07.811Z",
   "www.hagkaup.is": "2026-11-28T14:55:25.630Z",
   "heimkaup.is": "2026-11-28T14:55:24.794Z",
   "www.tolvutek.is": "2026-11-28T14:55:39.290Z",
@@ -33,6 +33,15 @@
   "ht.is": "2026-11-26T12:47:23.128Z"
  },
  "runs": [
+  {
+   "at": "2026-11-28T23:00:22.294Z",
+   "mode": "afsláttur",
+   "checked": 26,
+   "changed": 0,
+   "drops": 0,
+   "errors": 0,
+   "seconds": 676
+  },
   {
    "at": "2026-11-28T21:51:25.013Z",
    "mode": "afsláttur",
@@ -923,19 +932,10 @@
    "drops": 0,
    "errors": 2,
    "seconds": 73
-  },
-  {
-   "at": "2026-11-23T22:59:59.088Z",
-   "mode": "afsláttur",
-   "checked": 26,
-   "changed": 0,
-   "drops": 0,
-   "errors": 2,
-   "seconds": 154
   }
  ],
- "lastRun": "2026-11-28T21:51:25.010Z",
- "lastFinished": "2026-11-28T21:51:25.013Z",
+ "lastRun": "2026-11-28T22:50:03.969Z",
+ "lastFinished": "2026-11-28T23:00:22.294Z",
  "lastMorning": "2026-11-28",
  "alerts": {
   "brooks-glycerin-23": {
