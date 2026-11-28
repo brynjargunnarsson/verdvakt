@@ -8,15 +8,15 @@
   "CHASE 2"
  ],
  "codes": [],
- "searchedAt": "2026-11-27T18:29:45.863Z",
+ "searchedAt": "2026-11-28T19:26:26.870Z",
  "storesSearched": 65,
  "storesFailed": [
   {
-   "domain": "origo.is",
-   "error": "HTTP 503"
+   "domain": "computer.is",
+   "error": "HTTP 403"
   }
  ],
- "seconds": 633,
+ "seconds": 640,
  "results": [
   {
    "url": "https://brooksrunning.is/vara/chaser-5-short-2-0",
@@ -27,7 +27,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-11-27T18:29:45.863Z",
+   "seenAt": "2026-11-28T19:26:26.869Z",
    "via": "leit",
    "accessory": false
   },
@@ -40,7 +40,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-11-27T18:29:45.863Z",
+   "seenAt": "2026-11-28T19:26:26.869Z",
    "via": "leit",
    "accessory": false
   },
@@ -53,7 +53,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-11-27T18:29:45.863Z",
+   "seenAt": "2026-11-28T19:26:26.869Z",
    "via": "leit",
    "accessory": false
   },
@@ -66,7 +66,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-11-27T18:29:45.863Z",
+   "seenAt": "2026-11-28T19:26:26.869Z",
    "via": "leit",
    "accessory": false
   },
@@ -79,7 +79,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-11-27T18:29:45.863Z",
+   "seenAt": "2026-11-28T19:26:26.869Z",
    "via": "leit",
    "accessory": false
   },
@@ -92,7 +92,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-11-27T18:29:45.863Z",
+   "seenAt": "2026-11-28T19:26:26.869Z",
    "via": "leit",
    "accessory": false
   },
@@ -105,7 +105,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-11-27T18:29:45.863Z",
+   "seenAt": "2026-11-28T19:26:26.869Z",
    "via": "leit",
    "accessory": false
   },
@@ -118,7 +118,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-11-27T18:29:45.863Z",
+   "seenAt": "2026-11-28T19:26:26.869Z",
    "via": "leit",
    "accessory": false
   },
@@ -131,7 +131,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-11-27T18:29:45.863Z",
+   "seenAt": "2026-11-28T19:26:26.869Z",
    "via": "leit",
    "accessory": false
   },
@@ -144,7 +144,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-11-27T18:29:45.863Z",
+   "seenAt": "2026-11-28T19:26:26.869Z",
    "via": "leit",
    "accessory": false
   },
@@ -157,7 +157,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-11-27T18:29:45.863Z",
+   "seenAt": "2026-11-28T19:26:26.869Z",
    "via": "leit",
    "accessory": false
   },
@@ -170,7 +170,7 @@
    "score": 0.67,
    "marketplace": true,
    "foundAt": "2026-11-24T15:52:21.258Z",
-   "seenAt": "2026-11-27T18:29:45.863Z",
+   "seenAt": "2026-11-28T19:26:26.869Z",
    "via": "leit",
    "accessory": false
   },
@@ -183,7 +183,7 @@
    "score": 0.67,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-11-27T18:29:45.863Z",
+   "seenAt": "2026-11-28T19:26:26.870Z",
    "via": "leit",
    "accessory": false
   },
@@ -196,7 +196,7 @@
    "score": 0.67,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-11-27T18:29:45.863Z",
+   "seenAt": "2026-11-28T19:26:26.869Z",
    "via": "leit",
    "accessory": false
   },
@@ -209,7 +209,7 @@
    "score": 0.67,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-11-27T18:29:45.863Z",
+   "seenAt": "2026-11-28T19:26:26.870Z",
    "via": "leit",
    "accessory": false
   },
@@ -222,7 +222,7 @@
    "score": 0.67,
    "marketplace": true,
    "foundAt": "2026-11-25T16:45:12.049Z",
-   "seenAt": "2026-11-27T18:29:45.863Z",
+   "seenAt": "2026-11-28T19:26:26.869Z",
    "via": "leit",
    "accessory": false
   },
@@ -235,7 +235,7 @@
    "score": 0.67,
    "marketplace": true,
    "foundAt": "2026-11-25T16:45:12.049Z",
-   "seenAt": "2026-11-27T18:29:45.863Z",
+   "seenAt": "2026-11-28T19:26:26.869Z",
    "via": "leit",
    "accessory": false
   },
@@ -248,7 +248,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-11-27T18:29:45.863Z",
+   "seenAt": "2026-11-28T19:26:26.869Z",
    "via": "leit",
    "accessory": true
   },
@@ -261,7 +261,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-11-27T18:29:45.863Z",
+   "seenAt": "2026-11-28T19:26:26.869Z",
    "via": "leit",
    "accessory": true
   },
@@ -274,7 +274,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-19T15:47:09.527Z",
-   "seenAt": "2026-11-27T18:29:45.863Z",
+   "seenAt": "2026-11-28T19:26:26.869Z",
    "via": "leit",
    "accessory": true
   },
@@ -287,7 +287,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-11-27T18:29:45.863Z",
+   "seenAt": "2026-11-28T19:26:26.869Z",
    "via": "leit",
    "accessory": true
   },
@@ -300,7 +300,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-11-27T18:29:45.863Z",
+   "seenAt": "2026-11-28T19:26:26.869Z",
    "via": "leit",
    "accessory": true
   },
@@ -313,7 +313,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-11-27T18:29:45.863Z",
+   "seenAt": "2026-11-28T19:26:26.869Z",
    "via": "leit",
    "accessory": true
   },
@@ -326,7 +326,7 @@
    "score": 0.67,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-11-27T18:29:45.863Z",
+   "seenAt": "2026-11-28T19:26:26.869Z",
    "via": "leit",
    "accessory": true
   }

@@ -12,16 +12,33 @@
  "codes": [
   "TQ43LS03HEUXXC"
  ],
- "searchedAt": "2026-11-27T18:19:12.302Z",
+ "searchedAt": "2026-11-28T19:15:47.214Z",
  "storesSearched": 65,
  "storesFailed": [
+  {
+   "domain": "computer.is",
+   "error": "HTTP 403"
+  },
   {
    "domain": "www.att.is",
    "error": "HTTP 403"
   }
  ],
- "seconds": 1198,
+ "seconds": 1196,
  "results": [
+  {
+   "url": "https://bland.is/til-solu/raftaeki/sjonvarp-og-hljod/samsung-frame-65/5308609/",
+   "store": "bland.is",
+   "storeName": "Bland (markaðstorg)",
+   "title": "Samsung Frame 65",
+   "price": 220000,
+   "score": 0.67,
+   "marketplace": true,
+   "foundAt": "2026-11-28T19:15:47.214Z",
+   "seenAt": "2026-11-28T19:15:47.214Z",
+   "via": "leit",
+   "accessory": false
+  },
   {
    "url": "https://elko.is/vorur/samsung-43-the-frame-rammi-ljos-vidur-252912/VGSCFA43TKBXC",
    "store": "elko.is",
@@ -31,7 +48,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-09T22:36:50.417Z",
-   "seenAt": "2026-11-27T18:19:12.302Z",
+   "seenAt": "2026-11-28T19:15:47.214Z",
    "via": "leit",
    "accessory": true
   },
@@ -44,7 +61,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-09T22:36:50.417Z",
-   "seenAt": "2026-11-27T18:19:12.302Z",
+   "seenAt": "2026-11-28T19:15:47.214Z",
    "via": "leit",
    "accessory": true
   },
@@ -57,7 +74,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-09T22:36:50.417Z",
-   "seenAt": "2026-11-27T18:19:12.302Z",
+   "seenAt": "2026-11-28T19:15:47.214Z",
    "via": "leit",
    "accessory": true
   }
