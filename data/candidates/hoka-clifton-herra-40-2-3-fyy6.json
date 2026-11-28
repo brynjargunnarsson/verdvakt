@@ -7,9 +7,14 @@
   "Hoka Clifton 10 Herra Hlutlaus höggdempandi"
  ],
  "codes": [],
- "searchedAt": "2026-11-27T16:56:35.268Z",
+ "searchedAt": "2026-11-28T18:01:35.094Z",
  "storesSearched": 65,
- "storesFailed": [],
- "seconds": 607,
+ "storesFailed": [
+  {
+   "domain": "computer.is",
+   "error": "HTTP 403"
+  }
+ ],
+ "seconds": 628,
  "results": []
 }
