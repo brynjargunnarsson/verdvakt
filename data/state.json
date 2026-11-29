@@ -5,7 +5,7 @@
   "samsung-the-frame-43-guax": "2026-11-28T19:15:47.215Z",
   "chase-2-plus-mips-skidahjalmur-m2d4": "2026-11-28T19:26:26.871Z",
   "milwaukee-hjolsog-wfso": "2026-11-28T20:32:03.559Z",
-  "hoka-clifton-herra-40-2-3-fyy6": "2026-11-28T18:01:35.095Z",
+  "hoka-clifton-herra-40-2-3-fyy6": "2026-11-29T19:07:35.806Z",
   "kitchenaid-artisan-6eex": "2026-11-28T23:00:22.292Z",
   "kenwood-kmix-4ngi": "2026-11-28T23:59:27.230Z"
  },
@@ -33,6 +33,15 @@
   "ht.is": "2026-11-26T12:47:23.128Z"
  },
  "runs": [
+  {
+   "at": "2026-11-29T19:07:35.810Z",
+   "mode": "afsláttur",
+   "checked": 26,
+   "changed": 0,
+   "drops": 0,
+   "errors": 0,
+   "seconds": 670
+  },
   {
    "at": "2026-11-29T17:51:54.769Z",
    "mode": "afsláttur",
@@ -923,19 +932,10 @@
    "drops": 0,
    "errors": 2,
    "seconds": 92
-  },
-  {
-   "at": "2026-11-24T21:11:37.622Z",
-   "mode": "afsláttur",
-   "checked": 26,
-   "changed": 0,
-   "drops": 0,
-   "errors": 2,
-   "seconds": 778
   }
  ],
- "lastRun": "2026-11-29T17:51:54.765Z",
- "lastFinished": "2026-11-29T17:51:54.769Z",
+ "lastRun": "2026-11-29T18:57:30.504Z",
+ "lastFinished": "2026-11-29T19:07:35.810Z",
  "lastMorning": "2026-11-29",
  "alerts": {
   "brooks-glycerin-23": {
