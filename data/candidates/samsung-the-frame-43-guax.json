@@ -12,19 +12,15 @@
  "codes": [
   "TQ43LS03HEUXXC"
  ],
- "searchedAt": "2026-11-28T19:15:47.214Z",
- "storesSearched": 65,
+ "searchedAt": "2026-11-29T20:21:05.636Z",
+ "storesSearched": 64,
  "storesFailed": [
-  {
-   "domain": "computer.is",
-   "error": "HTTP 403"
-  },
   {
    "domain": "www.att.is",
    "error": "HTTP 403"
   }
  ],
- "seconds": 1196,
+ "seconds": 1254,
  "results": [
   {
    "url": "https://bland.is/til-solu/raftaeki/sjonvarp-og-hljod/samsung-frame-65/5308609/",
@@ -35,7 +31,7 @@
    "score": 0.67,
    "marketplace": true,
    "foundAt": "2026-11-28T19:15:47.214Z",
-   "seenAt": "2026-11-28T19:15:47.214Z",
+   "seenAt": "2026-11-29T20:21:05.636Z",
    "via": "leit",
    "accessory": false
   },
@@ -48,7 +44,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-09T22:36:50.417Z",
-   "seenAt": "2026-11-28T19:15:47.214Z",
+   "seenAt": "2026-11-29T20:21:05.636Z",
    "via": "leit",
    "accessory": true
   },
@@ -61,7 +57,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-09T22:36:50.417Z",
-   "seenAt": "2026-11-28T19:15:47.214Z",
+   "seenAt": "2026-11-29T20:21:05.636Z",
    "via": "leit",
    "accessory": true
   },
@@ -74,7 +70,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-09T22:36:50.417Z",
-   "seenAt": "2026-11-28T19:15:47.214Z",
+   "seenAt": "2026-11-29T20:21:05.636Z",
    "via": "leit",
    "accessory": true
   }
