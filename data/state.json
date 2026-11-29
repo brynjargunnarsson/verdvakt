@@ -13,7 +13,7 @@
   "elko.is": "2026-11-28T23:48:15.673Z",
   "kd.is": "2026-11-28T23:47:53.631Z",
   "computer.is": "2026-11-28T14:55:15.173Z",
-  "www.ormsson.is": "2026-11-28T22:50:07.811Z",
+  "www.ormsson.is": "2026-11-29T02:36:13.068Z",
   "www.hagkaup.is": "2026-11-28T23:48:04.514Z",
   "heimkaup.is": "2026-11-28T23:48:03.457Z",
   "www.tolvutek.is": "2026-11-28T23:48:16.213Z",
@@ -33,6 +33,15 @@
   "ht.is": "2026-11-26T12:47:23.128Z"
  },
  "runs": [
+  {
+   "at": "2026-11-29T02:36:13.073Z",
+   "mode": "afsláttur",
+   "checked": 26,
+   "changed": 0,
+   "drops": 0,
+   "errors": 0,
+   "seconds": 69
+  },
   {
    "at": "2026-11-29T01:14:37.668Z",
    "mode": "afsláttur",
@@ -923,19 +932,10 @@
    "drops": 1,
    "errors": 2,
    "seconds": 61
-  },
-  {
-   "at": "2026-11-24T02:38:53.662Z",
-   "mode": "afsláttur",
-   "checked": 26,
-   "changed": 0,
-   "drops": 0,
-   "errors": 2,
-   "seconds": 70
   }
  ],
- "lastRun": "2026-11-29T01:14:37.664Z",
- "lastFinished": "2026-11-29T01:14:37.668Z",
+ "lastRun": "2026-11-29T02:36:07.538Z",
+ "lastFinished": "2026-11-29T02:36:13.073Z",
  "lastMorning": "2026-11-28",
  "alerts": {
   "brooks-glycerin-23": {
