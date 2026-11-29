@@ -5,14 +5,9 @@
   "Glycerin 23"
  ],
  "codes": [],
- "searchedAt": "2026-11-28T20:06:30.688Z",
- "storesSearched": 65,
- "storesFailed": [
-  {
-   "domain": "computer.is",
-   "error": "HTTP 403"
-  }
- ],
- "seconds": 470,
+ "searchedAt": "2026-11-29T21:03:02.016Z",
+ "storesSearched": 64,
+ "storesFailed": [],
+ "seconds": 471,
  "results": []
 }
