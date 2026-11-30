@@ -12,7 +12,7 @@
   "MW-4933493587",
   "FCS552-0"
  ],
- "searchedAt": "2026-11-29T21:28:34.024Z",
+ "searchedAt": "2026-11-30T22:16:35.744Z",
  "storesSearched": 64,
  "storesFailed": [
   {
@@ -20,6 +20,6 @@
    "error": "HTTP 403"
   }
  ],
- "seconds": 1532,
+ "seconds": 1524,
  "results": []
 }
