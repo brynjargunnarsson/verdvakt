@@ -1,11 +1,11 @@
 {
  "elko.is": {
-  "checkedAt": "2026-11-29T23:52:40.727Z",
+  "checkedAt": "2026-11-30T04:21:43.818Z",
   "codes": [
    {
     "code": "ELKO",
-    "pct": 50,
-    "text": "vörurnar í vefverslun ELKO Gjafahugmyndir Við hjálpum þér að finna réttu gjöfina Nýtt ELKO blað Smelltu hér til að skoða ELKO blaðið Vinsælar vörur Madame S snyrtitaska með LED-spegli - Svört 4.995 kr. – 50% Beurer nuddb"
+    "pct": 21,
+    "text": "vörurnar í vefverslun ELKO Gjafahugmyndir Við hjálpum þér að finna réttu gjöfina Nýtt ELKO blað Smelltu hér til að skoða ELKO blaðið Vinsælar vörur – 21% Denver PFF-1021 stafrænn myndarammi 10,1\" - Hvítur 10.995 kr. Verð"
    }
   ],
   "salePages": [
@@ -32,7 +32,7 @@
   ]
  },
  "www.ormsson.is": {
-  "checkedAt": "2026-11-29T23:52:06.368Z",
+  "checkedAt": "2026-11-30T04:21:11.862Z",
   "codes": [],
   "salePages": []
  },
@@ -82,7 +82,7 @@
   "salePages": []
  },
  "www.husa.is": {
-  "checkedAt": "2026-11-29T23:52:29.553Z",
+  "checkedAt": "2026-11-30T04:21:34.672Z",
   "codes": [],
   "salePages": [
    "https://www.husa.is/adventuhatid/",
@@ -153,15 +153,15 @@
   ]
  },
  "brooksrunning.is": {
-  "checkedAt": "2026-11-29T23:52:38.655Z",
+  "checkedAt": "2026-11-30T04:21:41.315Z",
   "codes": [],
   "salePages": [
-   "https://brooksrunning.is/vara/hyperion-elite-5-2",
-   "https://brooksrunning.is/vara/hyperion-max-3-5",
-   "https://brooksrunning.is/vara/movement-built-in-bra-tank-2",
-   "https://brooksrunning.is/vara/dash-short-printed",
-   "https://brooksrunning.is/vara/catamount-4-6",
-   "https://brooksrunning.is/vara/catamount-4-5"
+   "https://brooksrunning.is/vara/canopy-jacket-5",
+   "https://brooksrunning.is/vara/dash-short-sleeve-2",
+   "https://brooksrunning.is/vara/canopy-jacket-4",
+   "https://brooksrunning.is/vara/run-in-crew-3-pack-2",
+   "https://brooksrunning.is/vara/run-in-crew-3-pack",
+   "https://brooksrunning.is/vara/dash-short-sleeve"
   ]
  },
  "utilif.is": {
