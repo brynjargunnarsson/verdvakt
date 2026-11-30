@@ -1,20 +1,12 @@
 {
  "elko.is": {
-  "checkedAt": "2026-11-30T04:21:43.818Z",
-  "codes": [
-   {
-    "code": "ELKO",
-    "pct": 21,
-    "text": "vörurnar í vefverslun ELKO Gjafahugmyndir Við hjálpum þér að finna réttu gjöfina Nýtt ELKO blað Smelltu hér til að skoða ELKO blaðið Vinsælar vörur – 21% Denver PFF-1021 stafrænn myndarammi 10,1\" - Hvítur 10.995 kr. Verð"
-   }
-  ],
+  "checkedAt": "2026-11-30T07:41:32.099Z",
+  "codes": [],
   "salePages": [
-   "https://elko.is/leit?q=tilbo%C3%B0",
-   "https://elko.is/leit?q=tilbo%C3%B0&sort=new",
-   "https://elko.is/leit?q=%C3%A1%20tilbo%C3%B0i",
-   "https://elko.is/leit?q=tilbo%C3%B0&categories=57",
-   "https://elko.is/leit?q=ryksugur%20%C3%A1%20tilbo%C3%B0i",
-   "https://elko.is/leit?q=Samsung%20%C3%A1%20tilbo%C3%B0i&page=1"
+   "https://elko.is/voruflokkar/heyrnartol-62",
+   "https://elko.is/voruflokkar/ferdahledslur-141",
+   "https://elko.is/voruflokkar/snyrting-og-heilsa-10?categories=176%2C179%2C180%2C182",
+   "https://elko.is/leit?q=Svartur%20f%C3%B6ssari"
   ]
  },
  "kd.is": {
@@ -32,7 +24,7 @@
   ]
  },
  "www.ormsson.is": {
-  "checkedAt": "2026-11-30T04:21:11.862Z",
+  "checkedAt": "2026-11-30T07:41:08.201Z",
   "codes": [],
   "salePages": []
  },
@@ -82,7 +74,7 @@
   "salePages": []
  },
  "www.husa.is": {
-  "checkedAt": "2026-11-30T04:21:34.672Z",
+  "checkedAt": "2026-11-30T07:41:27.907Z",
   "codes": [],
   "salePages": [
    "https://www.husa.is/adventuhatid/",
@@ -153,7 +145,7 @@
   ]
  },
  "brooksrunning.is": {
-  "checkedAt": "2026-11-30T04:21:41.315Z",
+  "checkedAt": "2026-11-30T07:41:28.897Z",
   "codes": [],
   "salePages": [
    "https://brooksrunning.is/vara/canopy-jacket-5",
