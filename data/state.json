@@ -10,29 +10,38 @@
   "kenwood-kmix-4ngi": "2026-12-01T02:09:30.634Z"
  },
  "lastSaleScan": {
-  "elko.is": "2026-12-01T01:48:55.791Z",
+  "elko.is": "2026-12-01T06:24:51.589Z",
   "kd.is": "2026-12-01T01:48:30.056Z",
   "computer.is": "2026-11-28T14:55:15.173Z",
-  "www.ormsson.is": "2026-12-01T01:48:24.339Z",
+  "www.ormsson.is": "2026-12-01T06:24:22.651Z",
   "www.hagkaup.is": "2026-12-01T01:48:40.781Z",
   "heimkaup.is": "2026-12-01T01:48:37.185Z",
   "www.tolvutek.is": "2026-12-01T01:48:51.384Z",
   "kokka.is": "2026-12-01T01:48:58.292Z",
   "www.ilva.is": "2026-12-01T01:49:10.060Z",
   "hrim.is": "2026-12-01T01:49:00.410Z",
-  "www.husa.is": "2026-12-01T01:49:06.983Z",
+  "www.husa.is": "2026-12-01T06:24:23.997Z",
   "byko.is": "2026-12-01T01:49:21.630Z",
   "www.epal.is": "2026-12-01T01:49:22.242Z",
   "snuran.is": "2026-12-01T01:49:01.853Z",
   "oskaskrin.is": "2026-12-01T01:49:33.777Z",
   "gjafabref.is": "2026-12-01T01:49:28.929Z",
   "hopkaup.is": "2026-12-01T01:49:39.994Z",
-  "brooksrunning.is": "2026-12-01T01:49:43.986Z",
+  "brooksrunning.is": "2026-12-01T06:24:52.201Z",
   "utilif.is": "2026-11-26T14:26:23.107Z",
   "tl.is": "2026-11-26T14:26:56.872Z",
   "ht.is": "2026-11-26T12:47:23.128Z"
  },
  "runs": [
+  {
+   "at": "2026-12-01T06:24:52.205Z",
+   "mode": "afsláttur",
+   "checked": 26,
+   "changed": 0,
+   "drops": 0,
+   "errors": 1,
+   "seconds": 100
+  },
   {
    "at": "2026-12-01T04:04:32.282Z",
    "mode": "afsláttur",
@@ -923,19 +932,10 @@
    "drops": 0,
    "errors": 0,
    "seconds": 95
-  },
-  {
-   "at": "2026-11-26T02:42:24.624Z",
-   "mode": "afsláttur",
-   "checked": 26,
-   "changed": 3,
-   "drops": 3,
-   "errors": 0,
-   "seconds": 143
   }
  ],
- "lastRun": "2026-12-01T04:04:32.276Z",
- "lastFinished": "2026-12-01T04:04:32.282Z",
+ "lastRun": "2026-12-01T06:24:17.688Z",
+ "lastFinished": "2026-12-01T06:24:52.205Z",
  "lastMorning": "2026-11-30",
  "alerts": {
   "brooks-glycerin-23": {
