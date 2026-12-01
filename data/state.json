@@ -34,6 +34,15 @@
  },
  "runs": [
   {
+   "at": "2026-12-01T04:04:32.282Z",
+   "mode": "afsláttur",
+   "checked": 26,
+   "changed": 7,
+   "drops": 0,
+   "errors": 1,
+   "seconds": 64
+  },
+  {
    "at": "2026-12-01T02:09:30.636Z",
    "mode": "afsláttur",
    "checked": 26,
@@ -923,19 +932,10 @@
    "drops": 3,
    "errors": 0,
    "seconds": 143
-  },
-  {
-   "at": "2026-11-26T01:18:58.028Z",
-   "mode": "afsláttur",
-   "checked": 26,
-   "changed": 0,
-   "drops": 0,
-   "errors": 0,
-   "seconds": 67
   }
  ],
- "lastRun": "2026-12-01T01:48:19.809Z",
- "lastFinished": "2026-12-01T02:09:30.636Z",
+ "lastRun": "2026-12-01T04:04:32.276Z",
+ "lastFinished": "2026-12-01T04:04:32.282Z",
  "lastMorning": "2026-11-30",
  "alerts": {
   "brooks-glycerin-23": {
@@ -961,8 +961,7 @@
    "lastAt": "2026-11-25T13:34:12.360Z"
   },
   "kitchenaid-artisan-6eex": {
-   "active": true,
-   "lastPrice": 91996,
+   "active": false,
    "lastAt": "2026-11-25T13:34:12.361Z"
   }
  },
