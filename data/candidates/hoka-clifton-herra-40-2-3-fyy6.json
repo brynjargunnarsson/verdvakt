@@ -7,14 +7,9 @@
   "Hoka Clifton 10 Herra Hlutlaus höggdempandi"
  ],
  "codes": [],
- "searchedAt": "2026-11-30T19:23:55.518Z",
- "storesSearched": 65,
- "storesFailed": [
-  {
-   "domain": "www.lyfogheilsa.is",
-   "error": "HTTP 429"
-  }
- ],
- "seconds": 630,
+ "searchedAt": "2026-12-01T21:00:01.361Z",
+ "storesSearched": 64,
+ "storesFailed": [],
+ "seconds": 627,
  "results": []
 }

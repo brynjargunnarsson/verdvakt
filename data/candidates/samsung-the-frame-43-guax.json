@@ -12,7 +12,7 @@
  "codes": [
   "TQ43LS03HEUXXC"
  ],
- "searchedAt": "2026-11-30T20:44:10.307Z",
+ "searchedAt": "2026-12-01T21:20:39.121Z",
  "storesSearched": 64,
  "storesFailed": [
   {
@@ -20,7 +20,7 @@
    "error": "HTTP 403"
   }
  ],
- "seconds": 1205,
+ "seconds": 1238,
  "results": [
   {
    "url": "https://bland.is/til-solu/raftaeki/sjonvarp-og-hljod/samsung-frame-65/5308609/",
@@ -31,7 +31,7 @@
    "score": 0.67,
    "marketplace": true,
    "foundAt": "2026-11-28T19:15:47.214Z",
-   "seenAt": "2026-11-30T20:44:10.307Z",
+   "seenAt": "2026-12-01T21:20:39.121Z",
    "via": "leit",
    "accessory": false
   },
@@ -44,20 +44,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-09T22:36:50.417Z",
-   "seenAt": "2026-11-30T20:44:10.307Z",
-   "via": "leit",
-   "accessory": true
-  },
-  {
-   "url": "https://elko.is/vorur/samsung-43-the-frame-rammi-brunn-252902/VGSCFA43BWBXC",
-   "store": "elko.is",
-   "storeName": "ELKO",
-   "title": "Samsung 43\" The Frame rammi - Brúnn",
-   "price": 7995,
-   "score": 1,
-   "marketplace": false,
-   "foundAt": "2026-11-09T22:36:50.417Z",
-   "seenAt": "2026-11-30T20:44:10.307Z",
+   "seenAt": "2026-12-01T21:20:39.121Z",
    "via": "leit",
    "accessory": true
   },
@@ -70,7 +57,20 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-09T22:36:50.417Z",
-   "seenAt": "2026-11-30T20:44:10.307Z",
+   "seenAt": "2026-12-01T21:20:39.121Z",
+   "via": "leit",
+   "accessory": true
+  },
+  {
+   "url": "https://elko.is/vorur/samsung-43-the-frame-rammi-brunn-252902/VGSCFA43BWBXC",
+   "store": "elko.is",
+   "storeName": "ELKO",
+   "title": "Samsung 43\" The Frame rammi - Brúnn",
+   "price": 7995,
+   "score": 1,
+   "marketplace": false,
+   "foundAt": "2026-11-09T22:36:50.417Z",
+   "seenAt": "2026-12-01T21:20:39.121Z",
    "via": "leit",
    "accessory": true
   }
