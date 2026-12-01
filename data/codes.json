@@ -1,6 +1,6 @@
 {
  "elko.is": {
-  "checkedAt": "2026-12-01T06:24:51.589Z",
+  "checkedAt": "2026-12-01T11:52:25.964Z",
   "codes": [],
   "salePages": [
    "https://elko.is/voruflokkar/heyrnartol-62",
@@ -10,7 +10,7 @@
   ]
  },
  "kd.is": {
-  "checkedAt": "2026-12-01T01:48:30.056Z",
+  "checkedAt": "2026-12-01T11:52:01.445Z",
   "codes": [],
   "salePages": [
    "https://kd.is/category/30?pc_promo=3%20%C3%A1ra%20%C3%A1byrg%C3%B0"
@@ -24,59 +24,62 @@
   ]
  },
  "www.ormsson.is": {
-  "checkedAt": "2026-12-01T06:24:22.651Z",
+  "checkedAt": "2026-12-01T11:51:54.876Z",
   "codes": [],
   "salePages": []
  },
  "www.hagkaup.is": {
-  "checkedAt": "2026-12-01T01:48:40.781Z",
+  "checkedAt": "2026-12-01T11:52:12.511Z",
   "codes": [],
   "salePages": [
    "https://www.hagkaup.is/grein/%C3%BEa%C3%B0-er-ekki-bara-gl%C3%A6silegur-afslattur-a-dimmum-dog"
   ]
  },
  "heimkaup.is": {
-  "checkedAt": "2026-12-01T01:48:37.185Z",
+  "checkedAt": "2026-12-01T11:52:08.665Z",
   "codes": [],
   "salePages": [
    "https://heimkaup.is/c/great-deals1-2718?showProducts=true"
   ]
  },
  "www.tolvutek.is": {
-  "checkedAt": "2026-12-01T01:48:51.384Z",
+  "checkedAt": "2026-12-01T11:52:23.961Z",
   "codes": [],
   "salePages": [
    "https://www.tolvutek.is/shop/category/562",
    "https://www.tolvutek.is/shop/category/featured-50-75-afslattur-591",
    "https://www.tolvutek.is/shop/category/591",
-   "https://www.tolvutek.is/shop/category/featured-allar-tilbodsvorur-562?search=playstation",
    "https://www.tolvutek.is/shop/category/lifsstils-og-snjallvorur-dotakassinn-422"
   ]
  },
  "kokka.is": {
-  "checkedAt": "2026-12-01T01:48:58.292Z",
+  "checkedAt": "2026-12-01T11:52:31.959Z",
   "codes": [],
   "salePages": []
  },
  "www.ilva.is": {
-  "checkedAt": "2026-12-01T01:49:10.060Z",
+  "checkedAt": "2026-12-01T11:52:42.875Z",
   "codes": [],
   "salePages": [
    "https://www.ilva.is/tilbod/black-friday-/"
   ]
  },
  "hrim.is": {
-  "checkedAt": "2026-12-01T01:49:00.410Z",
+  "checkedAt": "2026-12-01T11:52:30.957Z",
   "codes": [],
   "salePages": []
  },
  "www.husa.is": {
-  "checkedAt": "2026-12-01T06:24:23.997Z",
+  "checkedAt": "2026-12-01T11:53:01.692Z",
   "codes": [],
-  "salePages": []
+  "salePages": [
+   "https://www.husa.is/adventuhatid/",
+   "https://www.husa.is/eldhus-og-badherbergi/salerni/veggtengd-salerni/wc-laufen-pro-veggskalplusseta-svart-h8669577160001/",
+   "https://www.husa.is/eldhus-og-badherbergi/salerni/veggtengd-salerni/wc-veggskal-laufen-pro-rimless/"
+  ]
  },
  "byko.is": {
-  "checkedAt": "2026-12-01T01:49:21.630Z",
+  "checkedAt": "2026-12-01T11:52:55.754Z",
   "codes": [],
   "salePages": [
    "https://byko.is/bjartir-dagar",
@@ -84,16 +87,15 @@
   ]
  },
  "www.epal.is": {
-  "checkedAt": "2026-12-01T01:49:22.242Z",
+  "checkedAt": "2026-12-01T11:52:44.065Z",
   "codes": [],
   "salePages": [
    "https://www.epal.is/collections/tilbod",
-   "https://www.epal.is/search?q=j39&options%5Bprefix%5D=last&type=product",
    "https://www.epal.is/pages/fyrirtaekjagjafir"
   ]
  },
  "snuran.is": {
-  "checkedAt": "2026-12-01T01:49:01.853Z",
+  "checkedAt": "2026-12-01T11:52:34.908Z",
   "codes": [
    {
     "code": "ÚTSKRIFTIR",
@@ -116,29 +118,29 @@
   ]
  },
  "oskaskrin.is": {
-  "checkedAt": "2026-12-01T01:49:33.776Z",
+  "checkedAt": "2026-12-01T11:53:08.583Z",
   "codes": [],
   "salePages": []
  },
  "gjafabref.is": {
-  "checkedAt": "2026-12-01T01:49:28.929Z",
+  "checkedAt": "2026-12-01T11:53:11.042Z",
   "codes": [],
   "salePages": []
  },
  "hopkaup.is": {
-  "checkedAt": "2026-12-01T01:49:39.994Z",
+  "checkedAt": "2026-12-01T11:53:15.662Z",
   "codes": [],
   "salePages": [
    "https://hopkaup.is/oll-tilbod",
    "https://hopkaup.is/thjonusta",
-   "https://hopkaup.is/black-friday",
+   "https://hopkaup.is/vinsaelustu-tilbodin",
    "https://hopkaup.is/mama_pottrettur_blackfriday_jol26",
    "https://hopkaup.is/jolagjafir",
    "https://hopkaup.is/heilsutilbod"
   ]
  },
  "brooksrunning.is": {
-  "checkedAt": "2026-12-01T06:24:52.201Z",
+  "checkedAt": "2026-12-01T11:53:16.109Z",
   "codes": [],
   "salePages": [
    "https://brooksrunning.is/vara/canopy-jacket-5",
