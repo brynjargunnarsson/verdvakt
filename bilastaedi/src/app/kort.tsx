@@ -6,6 +6,7 @@
 import { goBack } from '../lib/nav';
 import { useState } from 'react';
 import { AppText, BigButton, Card, Field, Notice, Options, Screen, SectionTitle } from '../components/ui';
+import { USING_MOCK_PROVIDERS } from '../config/providers';
 import { parseExpiry } from '../domain/card';
 import type { PaymentMethod } from '../domain/types';
 import { t } from '../i18n';
@@ -82,7 +83,7 @@ export default function CardScreen() {
         maxLength={4}
         placeholder="4242"
         error={errors.last4}
-        hint={t('card.declineHint')}
+        hint={USING_MOCK_PROVIDERS ? t('card.declineHint') : undefined}
       />
       <Field
         label={t('card.expiry')}

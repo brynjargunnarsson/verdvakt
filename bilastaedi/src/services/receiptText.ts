@@ -1,3 +1,4 @@
+import { USING_MOCK_PROVIDERS } from '../config/providers';
 import { formatPlate } from '../domain/plate';
 import type { Receipt } from '../domain/types';
 import { t } from '../i18n';
@@ -22,8 +23,7 @@ export function receiptToText(r: Receipt): string {
       ? `${t('receipt.paidWith')}: ${r.paymentMethodLabel}`
       : t('receipt.paymentFailed'),
     `${t('receipt.reference')}: ${r.providerRef}${r.paymentRef ? ` / ${r.paymentRef}` : ''}`,
-    '',
-    t('receipt.mockNote'),
   ];
+  if (USING_MOCK_PROVIDERS) lines.push('', t('receipt.mockNote'));
   return lines.join('\n');
 }

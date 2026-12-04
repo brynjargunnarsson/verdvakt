@@ -17,6 +17,8 @@ import {
   type ViewStyle,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { USING_MOCK_PROVIDERS } from '../config/providers';
+import { TARIFFS_ARE_PLACEHOLDERS } from '../config/tariffs';
 import { formatPlate } from '../domain/plate';
 import { t } from '../i18n';
 import { font, radius, spacing, touch, useAppTheme } from '../theme';
@@ -272,6 +274,7 @@ export function Notice({ text, tone = 'warning' }: { text: string; tone?: 'warni
 }
 
 export function PlaceholderBanner() {
+  if (!TARIFFS_ARE_PLACEHOLDERS && !USING_MOCK_PROVIDERS) return null;
   return <Notice text={t('app.placeholderBanner')} />;
 }
 

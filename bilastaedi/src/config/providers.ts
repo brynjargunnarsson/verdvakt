@@ -8,3 +8,9 @@ export const MOCK_SIMULATION = {
   /** Líkur á hermdri netvillu í hverju kalli (0 = aldrei). */
   failureRate: 0.08,
 };
+
+/**
+ * True á meðan hermd kerfi eru notuð. Stýrir „hermd kvittun“-athugasemd.
+ * Setja á false þegar raunverulegir providers eru komnir í src/providers/index.ts.
+ */
+export const USING_MOCK_PROVIDERS = true;

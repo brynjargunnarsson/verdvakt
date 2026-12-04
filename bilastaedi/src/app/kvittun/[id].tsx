@@ -3,6 +3,7 @@ import { useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 import { Share } from 'react-native';
 import { AppText, BigButton, Card, KeyValue, Notice, Screen } from '../../components/ui';
+import { USING_MOCK_PROVIDERS } from '../../config/providers';
 import { formatPlate } from '../../domain/plate';
 import { t } from '../../i18n';
 import { formatDate, formatDuration, formatIsk, formatTime } from '../../lib/format';
@@ -65,7 +66,7 @@ export default function ReceiptScreen() {
           <KeyValue label={t('receipt.paidWith')} value={receipt.paymentMethodLabel} />
         ) : null}
         <KeyValue label={t('receipt.reference')} value={receipt.providerRef} />
-        <AppText variant="small">{t('receipt.mockNote')}</AppText>
+        {USING_MOCK_PROVIDERS ? <AppText variant="small">{t('receipt.mockNote')}</AppText> : null}
       </Card>
 
       <BigButton
