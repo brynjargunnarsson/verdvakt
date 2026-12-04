@@ -1,0 +1,142 @@
+{
+  "type": "FeatureCollection",
+  "_athugasemd": "STAÐGENGILSGÖGN: grófir ferhyrningar umhverfis miðborg Reykjavíkur, EKKI raunveruleg mörk gjaldsvæða. Skipta þarf út fyrir raunveruleg mörk frá Bílastæðasjóði/Reykjavíkurborg.",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "zoneId": "P1",
+        "priority": 4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -21.945,
+              64.1455
+            ],
+            [
+              -21.925,
+              64.1455
+            ],
+            [
+              -21.925,
+              64.149
+            ],
+            [
+              -21.945,
+              64.149
+            ],
+            [
+              -21.945,
+              64.1455
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zoneId": "P2",
+        "priority": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -21.955,
+              64.142
+            ],
+            [
+              -21.915,
+              64.142
+            ],
+            [
+              -21.915,
+              64.151
+            ],
+            [
+              -21.955,
+              64.151
+            ],
+            [
+              -21.955,
+              64.142
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zoneId": "P3",
+        "priority": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -21.965,
+              64.138
+            ],
+            [
+              -21.9,
+              64.138
+            ],
+            [
+              -21.9,
+              64.153
+            ],
+            [
+              -21.965,
+              64.153
+            ],
+            [
+              -21.965,
+              64.138
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zoneId": "P4",
+        "priority": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -21.98,
+              64.13
+            ],
+            [
+              -21.88,
+              64.13
+            ],
+            [
+              -21.88,
+              64.156
+            ],
+            [
+              -21.98,
+              64.156
+            ],
+            [
+              -21.98,
+              64.13
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
