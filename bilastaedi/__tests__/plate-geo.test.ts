@@ -79,3 +79,19 @@ describe('svæðatillaga', () => {
     }
   });
 });
+
+import { parseExpiry } from '../src/domain/card';
+
+describe('gildistími korts', () => {
+  const now = new Date(Date.UTC(2026, 11, 4));
+  it('les MM/ÁÁ', () => {
+    expect(parseExpiry('12/29', now)).toEqual({ month: 12, year: 2029 });
+    expect(parseExpiry('0130', now)).toEqual({ month: 1, year: 2030 });
+    expect(parseExpiry('12/26', now)).toEqual({ month: 12, year: 2026 });
+  });
+  it('hafnar ógildu og útrunnu', () => {
+    expect(parseExpiry('13/29', now)).toBeNull();
+    expect(parseExpiry('11/26', now)).toBeNull();
+    expect(parseExpiry('abc', now)).toBeNull();
+  });
+});

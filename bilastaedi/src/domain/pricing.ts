@@ -93,7 +93,7 @@ export function calculateParkingFee(
   const ms = chargeableMs(start, end, zone.schedule, options.holidays);
   const chargeableMinutes = roundChargeableMinutes(ms, options.roundUpToMinutes);
   return {
-    durationMinutes: Math.max(0, Math.floor((end - start) / MINUTE_MS)),
+    durationMinutes: Math.max(0, Math.ceil((end - start) / MINUTE_MS)),
     chargeableMinutes,
     feeIsk: Math.round((chargeableMinutes * zone.hourlyRateIsk) / 60),
   };

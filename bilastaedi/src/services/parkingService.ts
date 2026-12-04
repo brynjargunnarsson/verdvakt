@@ -92,7 +92,7 @@ export async function completeSession(
     vehicleNickname: args.vehicleNickname,
     startedAt: ended.startedAt,
     endedAt,
-    durationMinutes: Math.max(0, Math.floor((endedAt - ended.startedAt) / 60_000)),
+    durationMinutes: Math.max(0, Math.ceil((endedAt - ended.startedAt) / 60_000)),
     chargeableMinutes: result.chargeableMinutes,
     hourlyRateIsk: result.hourlyRateIsk,
     ...totals,

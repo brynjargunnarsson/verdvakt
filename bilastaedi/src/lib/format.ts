@@ -55,7 +55,8 @@ export function formatElapsed(ms: number): string {
 export function formatDuration(minutes: number): string {
   const h = Math.floor(minutes / 60);
   const m = Math.round(minutes % 60);
-  return h > 0 ? t('common.hoursMinutes', { h, m }) : t('common.minutesShort', { n: m });
+  if (h === 0) return t('common.minutesShort', { n: m });
+  return m === 0 ? t('common.hoursOnly', { h }) : t('common.hoursMinutes', { h, m });
 }
 
 export function formatMinuteOfDay(minute: number): string {

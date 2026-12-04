@@ -5,7 +5,7 @@ import { createMemoryStorage } from '../src/lib/storage';
 import { completeSession, estimateSessionCost, retryReceiptPayment } from '../src/services/parkingService';
 import { planReminders } from '../src/services/reminders';
 import { withSingleDefault } from '../src/domain/vehicles';
-import { formatElapsed, formatIsk, formatRelativeDay } from '../src/lib/format';
+import { formatDuration, formatElapsed, formatIsk, formatRelativeDay } from '../src/lib/format';
 import { hm } from '../src/config/tariffs';
 import type { PaymentMethod, Vehicle, Zone } from '../src/domain/types';
 
@@ -235,10 +235,30 @@ describe('ýmislegt', () => {
     expect(formatIsk(1234567)).toBe('1.234.567 kr.');
     expect(formatIsk(50)).toBe('50 kr.');
     expect(formatElapsed(65_000)).toBe('01:05');
+    expect(formatDuration(60)).toBe('1 klst.');
+    expect(formatDuration(95)).toBe('1 klst. 35 mín.');
+    expect(formatDuration(45)).toBe('45 mín.');
     expect(formatElapsed(3_725_000)).toBe('1:02:05');
     const now = at('2026-12-05T17:00'); // laugardagur
     expect(formatRelativeDay(at('2026-12-05T18:00'), now)).toBe('í dag kl. 18:00');
     expect(formatRelativeDay(at('2026-12-06T09:00'), now)).toBe('á morgun kl. 09:00');
     expect(formatRelativeDay(at('2026-12-07T09:00'), now)).toBe('á mánudag kl. 09:00');
+  });
+});
+
+import { receiptToText } from '../src/services/receiptText';
+
+describe('kvittun sem texti', () => {
+  it('inniheldur helstu upplýsingar', () => {
+    const text = receiptToText({
+      id: 'r1', sessionId: 's1', providerRef: 'MOCK-1', zoneId: 'P1', zoneName: 'Gjaldsvæði 1',
+      plate: 'AB123', vehicleNickname: 'Rauði', startedAt: at('2026-12-04T10:00'), endedAt: at('2026-12-04T11:30'),
+      durationMinutes: 90, chargeableMinutes: 90, hourlyRateIsk: 600, parkingFeeIsk: 900, serviceFeeIsk: 50,
+      totalIsk: 950, paymentMethodLabel: 'Visa •••• 4242', paymentStatus: 'paid', createdAt: 0,
+    });
+    expect(text).toContain('AB 123 (Rauði)');
+    expect(text).toContain('950 kr.');
+    expect(text).toContain('10:00');
+    expect(text).toContain('Visa •••• 4242');
   });
 });
