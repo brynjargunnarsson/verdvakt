@@ -1,6 +1,37 @@
 {
  "items": [
   {
+   "id": "15c248b5c7",
+   "at": "2026-12-08T09:50:27.208Z",
+   "type": "tilkynning",
+   "held": false,
+   "sent": true,
+   "reason": null,
+   "events": [
+    {
+     "productId": "milwaukee-hjolsog-wfso",
+     "name": "Milwaukee Hjólsög",
+     "price": 54590,
+     "store": "rubix.is",
+     "url": "https://rubix.is/vorur/MW-4933493587",
+     "baseline": 77990,
+     "reasons": [
+      {
+       "type": "verð",
+       "target": 78000
+      },
+      {
+       "type": "prósenta",
+       "pct": 25,
+       "baseline": 77990,
+       "drop": 30
+      }
+     ],
+     "suspect": false
+    }
+   ]
+  },
+  {
    "id": "b1fa2bfb0e",
    "at": "2026-12-08T03:24:15.677Z",
    "type": "lækkanir",
