@@ -4,7 +4,7 @@
   "learned": {
    "kind": "woo"
   },
-  "lastOk": "2026-12-01T23:05:52.842Z"
+  "lastOk": "2026-12-08T03:13:44.468Z"
  },
  "noona.is": {
   "fails": 0,
@@ -12,7 +12,7 @@
    "kind": "html",
    "searchUrl": "/n/search?q={q}"
   },
-  "lastOk": "2026-12-01T23:16:30.389Z"
+  "lastOk": "2026-12-08T03:19:12.698Z"
  },
  "www.dineout.is": {
   "fails": 0,
@@ -20,90 +20,90 @@
    "kind": "html",
    "searchUrl": "/explore?q={q}"
   },
-  "lastOk": "2026-12-01T23:15:45.881Z"
+  "lastOk": "2026-12-08T03:18:43.567Z"
  },
  "tl.is": {
-  "fails": 6,
+  "fails": 8,
   "lastError": "HTTP 403",
-  "lastErrorAt": "2026-11-26T15:40:03.222Z",
-  "pausedUntil": "2026-12-03T15:40:03.222Z"
+  "lastErrorAt": "2026-12-08T03:13:40.774Z",
+  "pausedUntil": "2026-12-15T03:13:40.774Z"
  },
  "ht.is": {
-  "fails": 6,
+  "fails": 8,
   "lastError": "HTTP 403",
-  "lastErrorAt": "2026-11-26T15:40:02.904Z",
-  "pausedUntil": "2026-12-03T15:40:02.904Z"
+  "lastErrorAt": "2026-12-08T03:13:40.618Z",
+  "pausedUntil": "2026-12-15T03:13:40.618Z"
  },
  "kd.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:06:15.997Z"
+  "lastOk": "2026-12-08T03:13:56.485Z"
  },
  "www.epal.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:05:58.944Z"
+  "lastOk": "2026-12-08T03:13:51.010Z"
  },
  "www.tolvutek.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:06:20.973Z"
+  "lastOk": "2026-12-08T03:13:57.774Z"
  },
  "snuran.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:06:05.055Z"
+  "lastOk": "2026-12-08T03:13:54.219Z"
  },
  "kokka.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:06:13.100Z"
+  "lastOk": "2026-12-08T03:13:59.027Z"
  },
  "computer.is": {
-  "fails": 5,
+  "fails": 7,
   "lastOk": "2026-11-27T23:02:10.648Z",
   "lastError": "HTTP 403",
-  "lastErrorAt": "2026-11-28T20:06:35.400Z",
-  "pausedUntil": "2026-12-05T20:06:35.400Z"
+  "lastErrorAt": "2026-12-08T03:13:47.751Z",
+  "pausedUntil": "2026-12-15T03:13:47.751Z"
  },
  "elko.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:06:22.248Z"
+  "lastOk": "2026-12-08T03:14:00.062Z"
  },
  "www.hagkaup.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:06:22.517Z"
+  "lastOk": "2026-12-08T03:14:09.216Z"
  },
  "hrim.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:06:45.973Z"
+  "lastOk": "2026-12-08T03:14:15.789Z"
  },
  "www.ilva.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:06:47.388Z"
+  "lastOk": "2026-12-08T03:14:19.156Z"
  },
  "www.husa.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:06:42.068Z"
+  "lastOk": "2026-12-08T03:14:22.918Z"
  },
  "heimkaup.is": {
   "fails": 0,
   "learned": {
    "kind": "type"
   },
-  "lastOk": "2026-12-01T23:06:40.886Z"
+  "lastOk": "2026-12-08T03:14:17.466Z"
  },
  "byko.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:06:56.816Z"
+  "lastOk": "2026-12-08T03:14:22.880Z"
  },
  "macland.is": {
   "fails": 0,
   "learned": {
    "kind": "woo"
   },
-  "lastOk": "2026-12-01T23:06:48.668Z"
+  "lastOk": "2026-12-08T03:14:22.687Z"
  },
  "utilif.is": {
-  "fails": 6,
+  "fails": 8,
   "lastError": "HTTP 403",
-  "lastErrorAt": "2026-11-26T15:40:44.392Z",
-  "pausedUntil": "2026-12-03T15:40:44.392Z"
+  "lastErrorAt": "2026-12-08T03:14:20.942Z",
+  "pausedUntil": "2026-12-15T03:14:20.942Z"
  },
  "epli.is": {
   "fails": 0,
@@ -111,15 +111,15 @@
    "kind": "html",
    "searchUrl": "/leit/?q={q}"
   },
-  "lastOk": "2026-12-01T23:07:16.540Z"
+  "lastOk": "2026-12-08T03:14:43.028Z"
  },
  "brooksrunning.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:07:13.645Z"
+  "lastOk": "2026-12-08T03:14:35.468Z"
  },
  "bland.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:08:26.937Z"
+  "lastOk": "2026-12-08T03:15:19.240Z"
  },
  "www.siminn.is": {
   "fails": 0,
@@ -127,42 +127,42 @@
    "kind": "html",
    "searchUrl": "/leit?q={q}"
   },
-  "lastOk": "2026-12-01T23:07:31.687Z"
+  "lastOk": "2026-12-08T03:14:51.514Z"
  },
  "samsungsetrid.is": {
-  "fails": 6,
+  "fails": 8,
   "lastError": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://samsungsetrid.is/\nCall log:\n  - navigating to \"https://samsungsetrid.is",
-  "lastErrorAt": "2026-11-26T15:41:20.833Z",
-  "pausedUntil": "2026-12-03T15:41:20.833Z"
+  "lastErrorAt": "2026-12-08T03:14:56.577Z",
+  "pausedUntil": "2026-12-15T03:14:56.577Z"
  },
  "byggtogbuid.is": {
-  "fails": 6,
+  "fails": 8,
   "learned": {
    "kind": "html",
    "searchUrl": "/catalogsearch/result?q={q}"
   },
   "lastOk": "2026-11-09T19:46:06.807Z",
   "lastError": "HTTP 403",
-  "lastErrorAt": "2026-11-26T15:41:18.449Z",
-  "pausedUntil": "2026-12-03T15:41:18.449Z"
+  "lastErrorAt": "2026-12-08T03:14:56.521Z",
+  "pausedUntil": "2026-12-15T03:14:56.521Z"
  },
  "www.rafland.is": {
-  "fails": 6,
+  "fails": 8,
   "learned": {
    "kind": "html",
    "searchUrl": "/catalogsearch/result?q={q}"
   },
   "lastOk": "2026-11-09T19:46:10.909Z",
   "lastError": "HTTP 403",
-  "lastErrorAt": "2026-11-26T15:41:23.888Z",
-  "pausedUntil": "2026-12-03T15:41:23.888Z"
+  "lastErrorAt": "2026-12-08T03:15:01.585Z",
+  "pausedUntil": "2026-12-15T03:15:01.585Z"
  },
  "spilavinir.is": {
   "fails": 0,
   "learned": {
    "kind": "woo"
   },
-  "lastOk": "2026-12-01T23:07:45.689Z",
+  "lastOk": "2026-12-08T03:15:04.393Z",
   "lastErrorAt": "2026-11-20T02:02:51.973Z"
  },
  "nexus.is": {
@@ -170,21 +170,21 @@
   "learned": {
    "kind": "woo"
   },
-  "lastOk": "2026-12-01T23:07:38.958Z"
+  "lastOk": "2026-12-08T03:15:00.652Z"
  },
  "dorma.is": {
   "fails": 0,
   "learned": {
    "kind": "woo"
   },
-  "lastOk": "2026-12-01T23:07:52.902Z"
+  "lastOk": "2026-12-08T03:15:09.121Z"
  },
  "betrabak.is": {
   "fails": 0,
   "learned": {
    "kind": "woo"
   },
-  "lastOk": "2026-12-01T23:07:59.984Z"
+  "lastOk": "2026-12-08T03:15:14.040Z"
  },
  "rumfo.is": {
   "fails": 0,
@@ -192,57 +192,57 @@
    "kind": "html",
    "searchUrl": "/search?search={q}"
   },
-  "lastOk": "2026-12-01T23:08:18.314Z"
+  "lastOk": "2026-12-08T03:15:25.979Z"
  },
  "sminor.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:07:41.914Z",
+  "lastOk": "2026-12-08T03:14:53.633Z",
   "learned": {
    "kind": "html",
    "searchUrl": "/leit?s={q}"
   }
  },
  "www.penninn.is": {
-  "fails": 6,
+  "fails": 8,
   "lastError": "HTTP 403",
-  "lastErrorAt": "2026-11-26T15:41:36.729Z",
-  "pausedUntil": "2026-12-03T15:41:36.729Z"
+  "lastErrorAt": "2026-12-08T03:15:22.612Z",
+  "pausedUntil": "2026-12-15T03:15:22.612Z"
  },
  "vodafone.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:09:38.739Z"
+  "lastOk": "2026-12-08T03:15:20.948Z"
  },
  "a4.is": {
-  "fails": 6,
+  "fails": 8,
   "learned": {
    "kind": "html",
    "searchUrl": "/catalogsearch/result?q={q}"
   },
   "lastOk": "2026-11-09T19:46:35.919Z",
   "lastError": "HTTP 403",
-  "lastErrorAt": "2026-11-26T15:41:35.067Z",
-  "pausedUntil": "2026-12-03T15:41:35.067Z"
+  "lastErrorAt": "2026-12-08T03:15:24.283Z",
+  "pausedUntil": "2026-12-15T03:15:24.283Z"
  },
  "modern.is": {
   "fails": 0,
   "learned": {
    "kind": "woo"
   },
-  "lastOk": "2026-12-01T23:08:33.300Z"
+  "lastOk": "2026-12-08T03:15:28.278Z"
  },
  "lumex.is": {
   "fails": 0,
   "learned": {
    "kind": "shopify"
   },
-  "lastOk": "2026-12-01T23:08:46.805Z"
+  "lastOk": "2026-12-08T03:15:31.269Z"
  },
  "dimm.is": {
   "fails": 0,
   "learned": {
    "kind": "shopify"
   },
-  "lastOk": "2026-12-01T23:08:50.623Z"
+  "lastOk": "2026-12-08T03:15:31.494Z"
  },
  "casa.is": {
   "fails": 0,
@@ -250,27 +250,27 @@
   "learned": {
    "kind": "woo"
   },
-  "lastOk": "2026-12-01T23:08:40.696Z"
+  "lastOk": "2026-12-08T03:15:30.649Z"
  },
  "tekk.is": {
   "fails": 0,
   "learned": {
    "kind": "shopify"
   },
-  "lastOk": "2026-12-01T23:08:52.911Z"
+  "lastOk": "2026-12-08T03:15:34.502Z"
  },
  "www.habitat.is": {
-  "fails": 6,
+  "fails": 8,
   "lastError": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.habitat.is/\nCall log:\n  - navigating to \"https://www.habitat",
-  "lastErrorAt": "2026-11-26T15:41:58.874Z",
-  "pausedUntil": "2026-12-03T15:41:58.874Z"
+  "lastErrorAt": "2026-12-08T03:15:33.984Z",
+  "pausedUntil": "2026-12-15T03:15:33.984Z"
  },
  "rammagerdin.is": {
   "fails": 0,
   "learned": {
    "kind": "shopify"
   },
-  "lastOk": "2026-12-01T23:08:56.739Z"
+  "lastOk": "2026-12-08T03:15:37.199Z"
  },
  "www.forlagid.is": {
   "fails": 0,
@@ -278,25 +278,25 @@
    "kind": "html",
    "searchUrl": "/leit?q={q}"
   },
-  "lastOk": "2026-12-01T23:08:44.475Z"
+  "lastOk": "2026-12-08T03:15:39.977Z"
  },
  "cintamani.is": {
   "fails": 0,
   "learned": {
    "kind": "woo"
   },
-  "lastOk": "2026-12-01T23:09:04.955Z"
+  "lastOk": "2026-12-08T03:15:40.663Z"
  },
  "zo-on.is": {
   "fails": 0,
   "learned": {
    "kind": "shopify"
   },
-  "lastOk": "2026-12-01T23:09:11.057Z"
+  "lastOk": "2026-12-08T03:15:40.394Z"
  },
  "eirvik.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:09:28.895Z",
+  "lastOk": "2026-12-08T03:15:28.063Z",
   "lastErrorAt": "2026-11-26T18:28:12.603Z"
  },
  "www.ikea.is": {
@@ -305,14 +305,14 @@
    "kind": "html",
    "searchUrl": "/is/search/?q={q}"
   },
-  "lastOk": "2026-12-01T23:09:10.689Z"
+  "lastOk": "2026-12-08T03:15:48.146Z"
  },
  "markid.is": {
   "fails": 0,
   "learned": {
    "kind": "shopify"
   },
-  "lastOk": "2026-12-01T23:09:29.758Z"
+  "lastOk": "2026-12-08T03:15:43.850Z"
  },
  "pfaff.is": {
   "fails": 0,
@@ -320,36 +320,36 @@
    "kind": "html",
    "searchUrl": "/search?advs=false&cid=0&mid=0&vid=0&q={q}&sid=false&isc=true&orderBy=11"
   },
-  "lastOk": "2026-12-01T23:09:23.619Z"
+  "lastOk": "2026-12-08T03:15:53.706Z"
  },
  "www.nova.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:10:23.444Z"
+  "lastOk": "2026-12-08T03:15:43.509Z"
  },
  "afreksvorur.is": {
   "fails": 0,
   "learned": {
    "kind": "shopify"
   },
-  "lastOk": "2026-12-01T23:09:35.887Z"
+  "lastOk": "2026-12-08T03:15:47.049Z"
  },
  "kunigund.is": {
-  "fails": 6,
+  "fails": 8,
   "learned": {
    "kind": "html",
    "searchUrl": "/catalogsearch/result?q={q}"
   },
   "lastOk": "2026-11-09T19:46:56.313Z",
   "lastError": "HTTP 403",
-  "lastErrorAt": "2026-11-26T15:41:58.562Z",
-  "pausedUntil": "2026-12-03T15:41:58.562Z"
+  "lastErrorAt": "2026-12-08T03:15:35.463Z",
+  "pausedUntil": "2026-12-15T03:15:35.463Z"
  },
  "sportvorur.is": {
   "fails": 0,
   "learned": {
    "kind": "woo"
   },
-  "lastOk": "2026-12-01T23:09:38.680Z"
+  "lastOk": "2026-12-08T03:15:49.947Z"
  },
  "everest.is": {
   "fails": 0,
@@ -357,7 +357,7 @@
    "kind": "html",
    "searchUrl": "/is/leit?q={q}"
   },
-  "lastOk": "2026-12-01T23:09:40.809Z"
+  "lastOk": "2026-12-08T03:15:59.423Z"
  },
  "orninn.is": {
   "fails": 0,
@@ -365,7 +365,7 @@
    "kind": "html",
    "searchUrl": "/search?q={q}"
   },
-  "lastOk": "2026-12-01T23:10:05.929Z"
+  "lastOk": "2026-12-08T03:16:09.317Z"
  },
  "beautybox.is": {
   "fails": 0,
@@ -373,7 +373,7 @@
    "kind": "html",
    "searchUrl": "/?s={q}&post_type=product"
   },
-  "lastOk": "2026-12-01T23:10:44.699Z"
+  "lastOk": "2026-12-08T03:16:28.104Z"
  },
  "lyfja.is": {
   "fails": 0,
@@ -381,25 +381,25 @@
    "kind": "html",
    "searchUrl": "/leit?query={q}"
   },
-  "lastOk": "2026-12-01T23:10:21.379Z"
+  "lastOk": "2026-12-08T03:16:18.156Z"
  },
  "www.66north.is": {
   "fails": 0,
   "learned": {
    "kind": "shopify"
   },
-  "lastOk": "2026-12-01T23:10:29.545Z"
+  "lastOk": "2026-12-08T03:16:21.396Z"
  },
  "www.lyfogheilsa.is": {
-  "fails": 5,
+  "fails": 7,
   "lastOk": "2026-11-22T14:06:14.401Z",
   "lastError": "HTTP 429",
-  "lastErrorAt": "2026-11-30T19:15:55.712Z",
-  "pausedUntil": "2026-12-07T19:15:55.712Z"
+  "lastErrorAt": "2026-12-08T03:16:01.065Z",
+  "pausedUntil": "2026-12-15T03:16:01.065Z"
  },
  "fjallakofinn.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:11:50.177Z"
+  "lastOk": "2026-12-08T03:16:39.314Z"
  },
  "origo.is": {
   "fails": 0,
@@ -407,22 +407,21 @@
    "kind": "html",
    "searchUrl": "/leitarnidurstodur?q={q}&page=1&perPage=10&Category=&notCategory=Blogg,Vidburdir"
   },
-  "lastOk": "2026-12-01T23:12:20.768Z",
+  "lastOk": "2026-12-08T03:17:01.284Z",
   "lastErrorAt": "2026-11-27T18:22:18.388Z"
  },
  "www.att.is": {
-  "fails": 1,
+  "fails": 0,
   "learned": {
    "kind": "html",
    "searchUrl": "/catalogsearch/result?q={q}"
   },
-  "lastOk": "2026-12-01T23:11:48.976Z",
-  "lastErrorAt": "2026-12-01T23:11:53.730Z",
-  "lastError": "HTTP 403"
+  "lastOk": "2026-12-08T03:17:14.148Z",
+  "lastErrorAt": "2026-12-01T23:11:53.730Z"
  },
  "www.sense.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:13:53.929Z"
+  "lastOk": "2026-12-08T03:17:43.488Z"
  },
  "costco.is": {
   "fails": 0,
@@ -430,68 +429,68 @@
    "kind": "html",
    "searchUrl": "/search?text={q}"
   },
-  "lastOk": "2026-12-01T23:14:24.482Z"
+  "lastOk": "2026-12-08T03:18:03.975Z"
  },
  "nespresso.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:14:48.457Z"
+  "lastOk": "2026-12-08T03:18:09.782Z"
  },
  "oskaskrin.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:15:55.008Z"
+  "lastOk": "2026-12-08T03:18:50.153Z"
  },
  "hopkaup.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:16:04.836Z"
+  "lastOk": "2026-12-08T03:19:13.472Z"
  },
  "gjafabref.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:16:01.791Z"
+  "lastOk": "2026-12-08T03:18:53.872Z"
  },
  "aha.is": {
-  "fails": 6,
+  "fails": 8,
   "lastError": "HTTP 403",
-  "lastErrorAt": "2026-11-26T15:45:36.426Z",
-  "pausedUntil": "2026-12-03T15:45:36.426Z"
+  "lastErrorAt": "2026-12-08T03:19:14.408Z",
+  "pausedUntil": "2026-12-15T03:19:14.408Z"
  },
  "ellingsen.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:24:39.627Z"
+  "lastOk": "2026-12-08T03:20:48.393Z"
  },
  "air.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:24:42.043Z"
+  "lastOk": "2026-12-08T03:20:49.336Z"
  },
  "lindex.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:25:25.635Z"
+  "lastOk": "2026-12-08T03:21:10.724Z"
  },
  "skor.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:25:33.041Z"
+  "lastOk": "2026-12-08T03:21:22.670Z"
  },
  "sm.is": {
-  "fails": 7,
+  "fails": 9,
   "learned": {
    "kind": "html",
    "searchUrl": "/catalogsearch/result?q={q}"
   },
   "lastOk": "2026-11-09T22:47:37.971Z",
   "lastError": "HTTP 404",
-  "lastErrorAt": "2026-11-26T15:45:40.557Z",
-  "pausedUntil": "2026-12-03T15:45:40.557Z"
+  "lastErrorAt": "2026-12-08T03:19:18.304Z",
+  "pausedUntil": "2026-12-15T03:19:18.304Z"
  },
  "gamestodin.is": {
   "fails": 0,
   "lastErrorAt": "2026-11-10T20:10:19.052Z",
-  "lastOk": "2026-12-01T23:18:25.814Z"
+  "lastOk": "2026-12-08T03:19:56.054Z"
  },
  "www.bako.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:20:41.570Z"
+  "lastOk": "2026-12-08T03:20:43.354Z"
  },
  "www.heimilistaeki.is": {
   "fails": 0,
-  "lastOk": "2026-12-01T23:31:09.068Z"
+  "lastOk": "2026-12-08T03:24:15.669Z"
  }
 }

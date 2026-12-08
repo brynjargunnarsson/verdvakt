@@ -9,9 +9,66 @@
  "codes": [
   "DEL-KMX751"
  ],
- "searchedAt": "2026-12-01T02:09:30.633Z",
- "storesSearched": 64,
- "storesFailed": [],
- "seconds": 593,
+ "searchedAt": "2026-12-08T03:24:15.672Z",
+ "storesSearched": 78,
+ "storesFailed": [
+  {
+   "domain": "ht.is",
+   "error": "HTTP 403"
+  },
+  {
+   "domain": "tl.is",
+   "error": "HTTP 403"
+  },
+  {
+   "domain": "computer.is",
+   "error": "HTTP 403"
+  },
+  {
+   "domain": "utilif.is",
+   "error": "HTTP 403"
+  },
+  {
+   "domain": "byggtogbuid.is",
+   "error": "HTTP 403"
+  },
+  {
+   "domain": "samsungsetrid.is",
+   "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://samsungsetrid.is/\nCall log:\n  - navigating to \"https://samsungsetrid.is"
+  },
+  {
+   "domain": "www.rafland.is",
+   "error": "HTTP 403"
+  },
+  {
+   "domain": "www.penninn.is",
+   "error": "HTTP 403"
+  },
+  {
+   "domain": "a4.is",
+   "error": "HTTP 403"
+  },
+  {
+   "domain": "www.habitat.is",
+   "error": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.habitat.is/\nCall log:\n  - navigating to \"https://www.habitat"
+  },
+  {
+   "domain": "kunigund.is",
+   "error": "HTTP 403"
+  },
+  {
+   "domain": "www.lyfogheilsa.is",
+   "error": "HTTP 429"
+  },
+  {
+   "domain": "aha.is",
+   "error": "HTTP 403"
+  },
+  {
+   "domain": "sm.is",
+   "error": "HTTP 404"
+  }
+ ],
+ "seconds": 640,
  "results": []
 }
