@@ -9,7 +9,7 @@
  "codes": [
   "KIT-5KSM125"
  ],
- "searchedAt": "2026-12-08T03:13:35.662Z",
+ "searchedAt": "2026-12-15T11:37:44.995Z",
  "storesSearched": 78,
  "storesFailed": [
   {
@@ -29,19 +29,15 @@
    "error": "HTTP 403"
   },
   {
-   "domain": "samsungsetrid.is",
-   "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://samsungsetrid.is/\nCall log:\n  - navigating to \"https://samsungsetrid.is"
-  },
-  {
    "domain": "byggtogbuid.is",
    "error": "HTTP 403"
   },
   {
-   "domain": "www.rafland.is",
-   "error": "HTTP 403"
+   "domain": "samsungsetrid.is",
+   "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://samsungsetrid.is/\nCall log:\n  - navigating to \"https://samsungsetrid.is"
   },
   {
-   "domain": "a4.is",
+   "domain": "www.rafland.is",
    "error": "HTTP 403"
   },
   {
@@ -49,8 +45,8 @@
    "error": "HTTP 403"
   },
   {
-   "domain": "www.habitat.is",
-   "error": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.habitat.is/\nCall log:\n  - navigating to \"https://www.habitat"
+   "domain": "a4.is",
+   "error": "HTTP 403"
   },
   {
    "domain": "kunigund.is",
@@ -61,14 +57,14 @@
    "error": "HTTP 429"
   },
   {
-   "domain": "aha.is",
-   "error": "HTTP 403"
+   "domain": "origo.is",
+   "error": "HTTP 404"
   },
   {
-   "domain": "sm.is",
-   "error": "HTTP 404"
+   "domain": "aha.is",
+   "error": "HTTP 403"
   }
  ],
- "seconds": 643,
+ "seconds": 799,
  "results": []
 }

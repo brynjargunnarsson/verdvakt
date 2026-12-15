@@ -9,15 +9,15 @@
  "codes": [
   "DEL-KMX751"
  ],
- "searchedAt": "2026-12-08T03:24:15.672Z",
+ "searchedAt": "2026-12-15T11:51:01.299Z",
  "storesSearched": 78,
  "storesFailed": [
   {
-   "domain": "ht.is",
+   "domain": "tl.is",
    "error": "HTTP 403"
   },
   {
-   "domain": "tl.is",
+   "domain": "ht.is",
    "error": "HTTP 403"
   },
   {
@@ -49,10 +49,6 @@
    "error": "HTTP 403"
   },
   {
-   "domain": "www.habitat.is",
-   "error": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.habitat.is/\nCall log:\n  - navigating to \"https://www.habitat"
-  },
-  {
    "domain": "kunigund.is",
    "error": "HTTP 403"
   },
@@ -61,14 +57,14 @@
    "error": "HTTP 429"
   },
   {
-   "domain": "aha.is",
-   "error": "HTTP 403"
+   "domain": "origo.is",
+   "error": "HTTP 404"
   },
   {
-   "domain": "sm.is",
-   "error": "HTTP 404"
+   "domain": "aha.is",
+   "error": "HTTP 403"
   }
  ],
- "seconds": 640,
+ "seconds": 796,
  "results": []
 }

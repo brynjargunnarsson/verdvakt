@@ -6,8 +6,8 @@
   "chase-2-plus-mips-skidahjalmur-m2d4": "2026-12-09T01:36:24.184Z",
   "milwaukee-hjolsog-wfso": "2026-12-09T02:07:56.177Z",
   "hoka-clifton-herra-40-2-3-fyy6": "2026-12-08T21:39:36.908Z",
-  "kitchenaid-artisan-6eex": "2026-12-08T03:13:35.663Z",
-  "kenwood-kmix-4ngi": "2026-12-08T03:24:15.673Z"
+  "kitchenaid-artisan-6eex": "2026-12-15T11:37:44.996Z",
+  "kenwood-kmix-4ngi": "2026-12-15T11:51:01.300Z"
  },
  "lastSaleScan": {
   "elko.is": "2026-12-01T20:48:37.332Z",
@@ -33,6 +33,15 @@
   "ht.is": "2026-11-26T12:47:23.128Z"
  },
  "runs": [
+  {
+   "at": "2026-12-15T11:51:01.303Z",
+   "mode": "venjulegt",
+   "checked": 26,
+   "changed": 0,
+   "drops": 0,
+   "errors": 1,
+   "seconds": 1658
+  },
   {
    "at": "2026-12-14T13:56:11.305Z",
    "mode": "venjulegt",
@@ -923,19 +932,10 @@
    "drops": 0,
    "errors": 0,
    "seconds": 92
-  },
-  {
-   "at": "2026-11-29T06:03:56.410Z",
-   "mode": "afsláttur",
-   "checked": 26,
-   "changed": 0,
-   "drops": 0,
-   "errors": 0,
-   "seconds": 90
   }
  ],
- "lastRun": "2026-12-14T13:56:11.300Z",
- "lastFinished": "2026-12-14T13:56:11.305Z",
+ "lastRun": "2026-12-15T11:24:26.134Z",
+ "lastFinished": "2026-12-15T11:51:01.303Z",
  "lastMorning": "2026-11-30",
  "alerts": {
   "brooks-glycerin-23": {
