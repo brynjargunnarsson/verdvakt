@@ -8,10 +8,19 @@
   "CHASE 2"
  ],
  "codes": [],
- "searchedAt": "2026-12-09T01:36:24.183Z",
- "storesSearched": 64,
- "storesFailed": [],
- "seconds": 575,
+ "searchedAt": "2026-12-16T16:28:48.379Z",
+ "storesSearched": 65,
+ "storesFailed": [
+  {
+   "domain": "www.habitat.is",
+   "error": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.habitat.is/\nCall log:\n  - navigating to \"https://www.habitat"
+  },
+  {
+   "domain": "sm.is",
+   "error": "HTTP 404"
+  }
+ ],
+ "seconds": 563,
  "results": [
   {
    "url": "https://elko.is/vorur/lexar-microsdxc-silver-plus-v30-64-gb-minnikort-2-stk-426740/LMSSIPL064GB2ANG",
@@ -22,7 +31,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-19T15:47:09.527Z",
-   "seenAt": "2026-12-09T01:36:24.183Z",
+   "seenAt": "2026-12-16T16:28:48.378Z",
    "via": "leit",
    "accessory": false
   },
@@ -35,7 +44,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-09T01:36:24.183Z",
+   "seenAt": "2026-12-16T16:28:48.379Z",
    "via": "leit",
    "accessory": false
   },
@@ -48,7 +57,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-09T01:36:24.183Z",
+   "seenAt": "2026-12-16T16:28:48.378Z",
    "via": "leit",
    "accessory": false
   },
@@ -61,7 +70,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-09T01:36:24.183Z",
+   "seenAt": "2026-12-16T16:28:48.378Z",
    "via": "leit",
    "accessory": false
   },
@@ -74,7 +83,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-09T01:36:24.183Z",
+   "seenAt": "2026-12-16T16:28:48.378Z",
    "via": "leit",
    "accessory": false
   },
@@ -87,7 +96,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-09T01:36:24.183Z",
+   "seenAt": "2026-12-16T16:28:48.378Z",
    "via": "leit",
    "accessory": false
   },
@@ -100,7 +109,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-09T01:36:24.183Z",
+   "seenAt": "2026-12-16T16:28:48.378Z",
    "via": "leit",
    "accessory": false
   },
@@ -113,7 +122,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-09T01:36:24.183Z",
+   "seenAt": "2026-12-16T16:28:48.379Z",
    "via": "leit",
    "accessory": false
   },
@@ -126,7 +135,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-09T01:36:24.183Z",
+   "seenAt": "2026-12-16T16:28:48.378Z",
    "via": "leit",
    "accessory": false
   },
@@ -139,7 +148,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-09T01:36:24.183Z",
+   "seenAt": "2026-12-16T16:28:48.378Z",
    "via": "leit",
    "accessory": false
   },
@@ -152,7 +161,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-09T01:36:24.183Z",
+   "seenAt": "2026-12-16T16:28:48.378Z",
    "via": "leit",
    "accessory": false
   },
@@ -160,12 +169,12 @@
    "url": "https://www.tolvutek.is/shop/mz-v9s4t0bw-4tb-pcie-gen5-nvme-2-0-ssd-m-2-samsung-990-evo-plus-ps5-ready-7094",
    "store": "www.tolvutek.is",
    "storeName": "Tölvutek",
-   "title": "4TB PCIe Gen5 NVMe 2.0 SSD M.2 Samsung 990 EVO Plus - PS5 Ready",
-   "price": 109990,
+   "title": "4TB PCIe Gen5 NVMe 2.0 SSD M.2 Samsung 990 EVO Plus",
+   "price": 99990,
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-09T01:36:24.183Z",
+   "seenAt": "2026-12-16T16:28:48.378Z",
    "via": "leit",
    "accessory": false
   },
@@ -178,7 +187,7 @@
    "score": 0.67,
    "marketplace": true,
    "foundAt": "2026-12-09T01:36:24.183Z",
-   "seenAt": "2026-12-09T01:36:24.183Z",
+   "seenAt": "2026-12-16T16:28:48.378Z",
    "via": "leit",
    "accessory": false
   },
@@ -191,7 +200,20 @@
    "score": 0.67,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-09T01:36:24.183Z",
+   "seenAt": "2026-12-16T16:28:48.379Z",
+   "via": "leit",
+   "accessory": false
+  },
+  {
+   "url": "https://bland.is/til-solu/raftaeki/myndavelar/sony-a7r3a-plus-sigma-35mm-f1-2-dg-dn-art/5311727/",
+   "store": "bland.is",
+   "storeName": "Bland (markaðstorg)",
+   "title": "Sony A7R3A plus Sigma 35mm f1.2 DG DN ART",
+   "price": 270000,
+   "score": 0.67,
+   "marketplace": true,
+   "foundAt": "2026-12-16T16:28:48.379Z",
+   "seenAt": "2026-12-16T16:28:48.379Z",
    "via": "leit",
    "accessory": false
   },
@@ -204,7 +226,7 @@
    "score": 0.67,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-09T01:36:24.183Z",
+   "seenAt": "2026-12-16T16:28:48.379Z",
    "via": "leit",
    "accessory": false
   },
@@ -217,7 +239,7 @@
    "score": 0.67,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-09T01:36:24.183Z",
+   "seenAt": "2026-12-16T16:28:48.379Z",
    "via": "leit",
    "accessory": false
   },
@@ -230,7 +252,7 @@
    "score": 0.67,
    "marketplace": true,
    "foundAt": "2026-11-25T16:45:12.049Z",
-   "seenAt": "2026-12-09T01:36:24.183Z",
+   "seenAt": "2026-12-16T16:28:48.379Z",
    "via": "leit",
    "accessory": false
   },
@@ -243,20 +265,20 @@
    "score": 0.67,
    "marketplace": true,
    "foundAt": "2026-11-25T16:45:12.049Z",
-   "seenAt": "2026-12-09T01:36:24.183Z",
+   "seenAt": "2026-12-16T16:28:48.379Z",
    "via": "leit",
    "accessory": false
   },
   {
-   "url": "https://nexus.is/vara/hammer-of-thor-magnus-chase-2/",
+   "url": "https://nexus.is/vara/blox-fruits-series-2-huge-fruits-plush-2/",
    "store": "nexus.is",
    "storeName": "Nexus",
-   "title": "Hammer of Thor (Magnus Chase 2)",
-   "price": 1999,
+   "title": "MJÚKDÝR Blox Fruits Series 2 Huge Fruits Plush",
+   "price": 6799,
    "score": 1,
    "marketplace": false,
-   "foundAt": "2026-11-30T21:43:28.860Z",
-   "seenAt": "2026-12-09T01:36:24.183Z",
+   "foundAt": "2026-12-16T16:28:48.379Z",
+   "seenAt": "2026-12-16T16:28:48.379Z",
    "via": "leit",
    "accessory": true
   },
@@ -269,7 +291,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-09T01:36:24.183Z",
+   "seenAt": "2026-12-16T16:28:48.378Z",
    "via": "leit",
    "accessory": true
   },
@@ -282,7 +304,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-09T01:36:24.183Z",
+   "seenAt": "2026-12-16T16:28:48.379Z",
    "via": "leit",
    "accessory": true
   },
@@ -295,7 +317,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-09T01:36:24.183Z",
+   "seenAt": "2026-12-16T16:28:48.379Z",
    "via": "leit",
    "accessory": true
   },
@@ -308,7 +330,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-09T01:36:24.183Z",
+   "seenAt": "2026-12-16T16:28:48.378Z",
    "via": "leit",
    "accessory": true
   },
@@ -321,7 +343,7 @@
    "score": 0.67,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-09T01:36:24.183Z",
+   "seenAt": "2026-12-16T16:28:48.379Z",
    "via": "leit",
    "accessory": true
   }

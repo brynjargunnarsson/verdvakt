@@ -12,9 +12,22 @@
   "MW-4933493587",
   "FCS552-0"
  ],
- "searchedAt": "2026-12-09T02:07:56.176Z",
- "storesSearched": 64,
- "storesFailed": [],
- "seconds": 1440,
+ "searchedAt": "2026-12-16T16:59:41.443Z",
+ "storesSearched": 65,
+ "storesFailed": [
+  {
+   "domain": "www.habitat.is",
+   "error": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.habitat.is/\nCall log:\n  - navigating to \"https://www.habitat"
+  },
+  {
+   "domain": "www.att.is",
+   "error": "HTTP 403"
+  },
+  {
+   "domain": "sm.is",
+   "error": "HTTP 404"
+  }
+ ],
+ "seconds": 1411,
  "results": []
 }
