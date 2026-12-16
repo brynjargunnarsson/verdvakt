@@ -7,9 +7,22 @@
   "Hoka Clifton 10 Herra Hlutlaus höggdempandi"
  ],
  "codes": [],
- "searchedAt": "2026-12-08T21:39:36.906Z",
- "storesSearched": 64,
- "storesFailed": [],
- "seconds": 547,
+ "searchedAt": "2026-12-16T05:23:11.361Z",
+ "storesSearched": 66,
+ "storesFailed": [
+  {
+   "domain": "www.habitat.is",
+   "error": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.habitat.is/\nCall log:\n  - navigating to \"https://www.habitat"
+  },
+  {
+   "domain": "origo.is",
+   "error": "HTTP 404"
+  },
+  {
+   "domain": "sm.is",
+   "error": "HTTP 404"
+  }
+ ],
+ "seconds": 536,
  "results": []
 }
