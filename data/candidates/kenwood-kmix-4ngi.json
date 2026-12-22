@@ -9,15 +9,15 @@
  "codes": [
   "DEL-KMX751"
  ],
- "searchedAt": "2026-12-15T11:51:01.299Z",
- "storesSearched": 78,
+ "searchedAt": "2026-12-22T15:06:47.015Z",
+ "storesSearched": 75,
  "storesFailed": [
   {
-   "domain": "tl.is",
+   "domain": "ht.is",
    "error": "HTTP 403"
   },
   {
-   "domain": "ht.is",
+   "domain": "tl.is",
    "error": "HTTP 403"
   },
   {
@@ -29,23 +29,23 @@
    "error": "HTTP 403"
   },
   {
-   "domain": "byggtogbuid.is",
-   "error": "HTTP 403"
-  },
-  {
    "domain": "samsungsetrid.is",
    "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://samsungsetrid.is/\nCall log:\n  - navigating to \"https://samsungsetrid.is"
+  },
+  {
+   "domain": "byggtogbuid.is",
+   "error": "HTTP 403"
   },
   {
    "domain": "www.rafland.is",
    "error": "HTTP 403"
   },
   {
-   "domain": "www.penninn.is",
+   "domain": "a4.is",
    "error": "HTTP 403"
   },
   {
-   "domain": "a4.is",
+   "domain": "www.penninn.is",
    "error": "HTTP 403"
   },
   {
@@ -57,14 +57,10 @@
    "error": "HTTP 429"
   },
   {
-   "domain": "origo.is",
-   "error": "HTTP 404"
-  },
-  {
    "domain": "aha.is",
    "error": "HTTP 403"
   }
  ],
- "seconds": 796,
+ "seconds": 786,
  "results": []
 }
