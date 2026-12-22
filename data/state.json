@@ -34,6 +34,15 @@
  },
  "runs": [
   {
+   "at": "2026-12-22T20:50:42.213Z",
+   "mode": "venjulegt",
+   "checked": 26,
+   "changed": 0,
+   "drops": 0,
+   "errors": 1,
+   "seconds": 70
+  },
+  {
    "at": "2026-12-22T15:06:47.019Z",
    "mode": "venjulegt",
    "checked": 26,
@@ -923,19 +932,10 @@
    "drops": 0,
    "errors": 0,
    "seconds": 698
-  },
-  {
-   "at": "2026-11-30T17:46:02.749Z",
-   "mode": "afsláttur",
-   "checked": 26,
-   "changed": 0,
-   "drops": 0,
-   "errors": 0,
-   "seconds": 175
   }
  ],
- "lastRun": "2026-12-22T14:40:40.885Z",
- "lastFinished": "2026-12-22T15:06:47.019Z",
+ "lastRun": "2026-12-22T20:50:42.210Z",
+ "lastFinished": "2026-12-22T20:50:42.213Z",
  "lastMorning": "2026-11-30",
  "alerts": {
   "brooks-glycerin-23": {
