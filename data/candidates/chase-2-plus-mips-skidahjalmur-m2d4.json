@@ -8,7 +8,7 @@
   "CHASE 2"
  ],
  "codes": [],
- "searchedAt": "2026-12-16T16:28:48.379Z",
+ "searchedAt": "2026-12-23T21:26:43.437Z",
  "storesSearched": 65,
  "storesFailed": [
   {
@@ -16,11 +16,15 @@
    "error": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.habitat.is/\nCall log:\n  - navigating to \"https://www.habitat"
   },
   {
+   "domain": "cintamani.is",
+   "error": "HTTP 522"
+  },
+  {
    "domain": "sm.is",
    "error": "HTTP 404"
   }
  ],
- "seconds": 563,
+ "seconds": 549,
  "results": [
   {
    "url": "https://elko.is/vorur/lexar-microsdxc-silver-plus-v30-64-gb-minnikort-2-stk-426740/LMSSIPL064GB2ANG",
@@ -31,7 +35,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-19T15:47:09.527Z",
-   "seenAt": "2026-12-16T16:28:48.378Z",
+   "seenAt": "2026-12-23T21:26:43.436Z",
    "via": "leit",
    "accessory": false
   },
@@ -44,7 +48,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-16T16:28:48.379Z",
+   "seenAt": "2026-12-23T21:26:43.436Z",
    "via": "leit",
    "accessory": false
   },
@@ -57,7 +61,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-16T16:28:48.378Z",
+   "seenAt": "2026-12-23T21:26:43.436Z",
    "via": "leit",
    "accessory": false
   },
@@ -70,7 +74,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-16T16:28:48.378Z",
+   "seenAt": "2026-12-23T21:26:43.436Z",
    "via": "leit",
    "accessory": false
   },
@@ -83,7 +87,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-16T16:28:48.378Z",
+   "seenAt": "2026-12-23T21:26:43.436Z",
    "via": "leit",
    "accessory": false
   },
@@ -96,7 +100,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-16T16:28:48.378Z",
+   "seenAt": "2026-12-23T21:26:43.436Z",
    "via": "leit",
    "accessory": false
   },
@@ -109,7 +113,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-16T16:28:48.378Z",
+   "seenAt": "2026-12-23T21:26:43.436Z",
    "via": "leit",
    "accessory": false
   },
@@ -122,7 +126,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-16T16:28:48.379Z",
+   "seenAt": "2026-12-23T21:26:43.436Z",
    "via": "leit",
    "accessory": false
   },
@@ -135,7 +139,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-16T16:28:48.378Z",
+   "seenAt": "2026-12-23T21:26:43.436Z",
    "via": "leit",
    "accessory": false
   },
@@ -148,7 +152,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-16T16:28:48.378Z",
+   "seenAt": "2026-12-23T21:26:43.436Z",
    "via": "leit",
    "accessory": false
   },
@@ -161,7 +165,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-16T16:28:48.378Z",
+   "seenAt": "2026-12-23T21:26:43.436Z",
    "via": "leit",
    "accessory": false
   },
@@ -174,7 +178,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-16T16:28:48.378Z",
+   "seenAt": "2026-12-23T21:26:43.436Z",
    "via": "leit",
    "accessory": false
   },
@@ -187,7 +191,7 @@
    "score": 0.67,
    "marketplace": true,
    "foundAt": "2026-12-09T01:36:24.183Z",
-   "seenAt": "2026-12-16T16:28:48.378Z",
+   "seenAt": "2026-12-23T21:26:43.436Z",
    "via": "leit",
    "accessory": false
   },
@@ -200,7 +204,7 @@
    "score": 0.67,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-16T16:28:48.379Z",
+   "seenAt": "2026-12-23T21:26:43.436Z",
    "via": "leit",
    "accessory": false
   },
@@ -213,7 +217,7 @@
    "score": 0.67,
    "marketplace": true,
    "foundAt": "2026-12-16T16:28:48.379Z",
-   "seenAt": "2026-12-16T16:28:48.379Z",
+   "seenAt": "2026-12-23T21:26:43.436Z",
    "via": "leit",
    "accessory": false
   },
@@ -226,7 +230,7 @@
    "score": 0.67,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-16T16:28:48.379Z",
+   "seenAt": "2026-12-23T21:26:43.436Z",
    "via": "leit",
    "accessory": false
   },
@@ -239,7 +243,7 @@
    "score": 0.67,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-16T16:28:48.379Z",
+   "seenAt": "2026-12-23T21:26:43.436Z",
    "via": "leit",
    "accessory": false
   },
@@ -252,7 +256,7 @@
    "score": 0.67,
    "marketplace": true,
    "foundAt": "2026-11-25T16:45:12.049Z",
-   "seenAt": "2026-12-16T16:28:48.379Z",
+   "seenAt": "2026-12-23T21:26:43.436Z",
    "via": "leit",
    "accessory": false
   },
@@ -265,7 +269,7 @@
    "score": 0.67,
    "marketplace": true,
    "foundAt": "2026-11-25T16:45:12.049Z",
-   "seenAt": "2026-12-16T16:28:48.379Z",
+   "seenAt": "2026-12-23T21:26:43.436Z",
    "via": "leit",
    "accessory": false
   },
@@ -278,7 +282,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-12-16T16:28:48.379Z",
-   "seenAt": "2026-12-16T16:28:48.379Z",
+   "seenAt": "2026-12-23T21:26:43.436Z",
    "via": "leit",
    "accessory": true
   },
@@ -291,7 +295,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-16T16:28:48.378Z",
+   "seenAt": "2026-12-23T21:26:43.436Z",
    "via": "leit",
    "accessory": true
   },
@@ -304,7 +308,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-16T16:28:48.379Z",
+   "seenAt": "2026-12-23T21:26:43.436Z",
    "via": "leit",
    "accessory": true
   },
@@ -317,7 +321,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-16T16:28:48.379Z",
+   "seenAt": "2026-12-23T21:26:43.436Z",
    "via": "leit",
    "accessory": true
   },
@@ -330,7 +334,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-16T16:28:48.378Z",
+   "seenAt": "2026-12-23T21:26:43.436Z",
    "via": "leit",
    "accessory": true
   },
@@ -343,7 +347,7 @@
    "score": 0.67,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-16T16:28:48.379Z",
+   "seenAt": "2026-12-23T21:26:43.436Z",
    "via": "leit",
    "accessory": true
   }

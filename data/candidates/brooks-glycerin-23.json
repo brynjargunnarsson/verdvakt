@@ -5,7 +5,7 @@
   "Glycerin 23"
  ],
  "codes": [],
- "searchedAt": "2026-12-16T16:36:10.389Z",
+ "searchedAt": "2026-12-23T21:33:59.739Z",
  "storesSearched": 65,
  "storesFailed": [
   {
@@ -13,10 +13,18 @@
    "error": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.habitat.is/\nCall log:\n  - navigating to \"https://www.habitat"
   },
   {
+   "domain": "lyfja.is",
+   "error": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://lyfja.is/leit?query=Glycerin%2023\nCall log:\n  - navigating to \"https://lyfja.is/leit?query=Glycerin%2023\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "domain": "cintamani.is",
+   "error": "HTTP 522"
+  },
+  {
    "domain": "sm.is",
    "error": "HTTP 404"
   }
  ],
- "seconds": 442,
+ "seconds": 436,
  "results": []
 }
