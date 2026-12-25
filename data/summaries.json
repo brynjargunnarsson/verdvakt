@@ -1,6 +1,95 @@
 {
  "items": [
   {
+   "id": "6d603df9a6",
+   "at": "2026-12-25T08:56:40.570Z",
+   "type": "lækkanir",
+   "event": null,
+   "changes": [
+    {
+     "productId": "samsung-the-frame-43-guax",
+     "name": "Samsung the frame 43\"",
+     "store": "rafland.is",
+     "storeName": "Rafland",
+     "url": "http://rafland.is/samsung-43-the-frame-qled-uhd-4k-sjonvarp-2026.html",
+     "from": 159995,
+     "to": 119995,
+     "pct": -25,
+     "newLow": false,
+     "suspect": false,
+     "target": null,
+     "marketplace": false
+    },
+    {
+     "productId": "samsung-the-frame-43-guax",
+     "name": "Samsung the frame 43\"",
+     "store": "ht.is",
+     "storeName": "Heimilistæki",
+     "url": "https://ht.is/samsung-43-the-frame-qled-uhd-4k-sjonvarp-2026.html",
+     "from": 159995,
+     "to": 119995,
+     "pct": -25,
+     "newLow": false,
+     "suspect": false,
+     "target": null,
+     "marketplace": false
+    },
+    {
+     "productId": "kenwood-kmix-4ngi",
+     "name": "Kenwood Kmix",
+     "store": "ht.is",
+     "storeName": "Heimilistæki",
+     "url": "https://ht.is/kenwood-kmix-hrarivel-svort.html",
+     "from": 59995,
+     "to": 53996,
+     "pct": -10,
+     "newLow": false,
+     "suspect": false,
+     "target": null,
+     "marketplace": false
+    },
+    {
+     "productId": "kitchenaid-artisan-6eex",
+     "name": "Kitchenaid artisan",
+     "store": "rafland.is",
+     "storeName": "Rafland",
+     "url": "https://rafland.is/kitchenaid-hrarivel-125-pistasiugran.html",
+     "from": 114995,
+     "to": 91996,
+     "pct": -20,
+     "newLow": false,
+     "suspect": false,
+     "target": 114000,
+     "marketplace": false
+    }
+   ]
+  },
+  {
+   "id": "7692d14832",
+   "at": "2026-12-25T08:56:40.570Z",
+   "type": "tilkynning",
+   "held": false,
+   "sent": true,
+   "reason": null,
+   "events": [
+    {
+     "productId": "kitchenaid-artisan-6eex",
+     "name": "Kitchenaid artisan",
+     "price": 91996,
+     "store": "Rafland",
+     "url": "https://rafland.is/kitchenaid-hrarivel-125-pistasiugran.html",
+     "baseline": 114995,
+     "reasons": [
+      {
+       "type": "verð",
+       "target": 114000
+      }
+     ],
+     "suspect": false
+    }
+   ]
+  },
+  {
    "id": "15c248b5c7",
    "at": "2026-12-08T09:50:27.208Z",
    "type": "tilkynning",
