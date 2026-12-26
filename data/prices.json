@@ -7,7 +7,7 @@
    "store": "brooksrunning.is",
    "storeName": "Brooks",
    "marketplace": false,
-   "lastChecked": "2026-12-26T08:34:37.093Z",
+   "lastChecked": "2026-12-26T15:15:38.317Z",
    "title": "Glycerin 23",
    "available": true,
    "wasPrice": null,
@@ -20,7 +20,13 @@
    "maxAt": "2026-11-09T12:23:28.362Z",
    "minAt": "2026-11-23T10:42:04.961Z",
    "previous": 19990,
-   "previousAt": "2026-11-23T10:42:04.961Z"
+   "previousAt": "2026-11-23T10:42:04.961Z",
+   "flags": [
+    {
+     "type": "gervi",
+     "text": "Verðið var hækkað fyrir afsláttardaginn: það var 19.990 kr. fyrr á tímabilinu, svo „tilboðið“ er ekki lægra en það."
+    }
+   ]
   },
   "dda3089faf": {
    "productId": "samsung-the-frame-43-guax",
@@ -29,7 +35,7 @@
    "store": "ht.is",
    "storeName": "Heimilistæki",
    "marketplace": false,
-   "lastChecked": "2026-12-26T08:34:36.578Z",
+   "lastChecked": "2026-12-26T15:15:36.857Z",
    "title": "Samsung 43\" The Frame QLED UHD 4K Sjónvarp (2026)",
    "available": true,
    "wasPrice": 159995,
@@ -51,7 +57,7 @@
    "store": "elko.is",
    "storeName": "ELKO",
    "marketplace": false,
-   "lastChecked": "2026-12-26T08:34:26.946Z",
+   "lastChecked": "2026-12-26T15:15:37.179Z",
    "title": "Samsung 43 The Frame QLED sjónvarp (2026)",
    "available": true,
    "wasPrice": null,
@@ -64,7 +70,13 @@
    "maxAt": "2026-11-09T22:38:19.012Z",
    "minAt": "2026-11-22T04:37:00.498Z",
    "previous": 119995,
-   "previousAt": "2026-11-22T15:49:44.981Z"
+   "previousAt": "2026-11-22T15:49:44.981Z",
+   "flags": [
+    {
+     "type": "gervi",
+     "text": "Verðið var hækkað fyrir afsláttardaginn: það var 119.995 kr. fyrr á tímabilinu, svo „tilboðið“ er ekki lægra en það."
+    }
+   ]
   },
   "ee51833f50": {
    "productId": "samsung-the-frame-43-guax",
@@ -73,7 +85,7 @@
    "store": "rafland.is",
    "storeName": "Rafland",
    "marketplace": false,
-   "lastChecked": "2026-12-26T08:34:36.885Z",
+   "lastChecked": "2026-12-26T15:15:37.287Z",
    "title": "Samsung 43\" The Frame QLED UHD 4K Sjónvarp (2026)",
    "available": true,
    "wasPrice": 159995,
@@ -95,7 +107,7 @@
    "store": "markid.is",
    "storeName": "Markið",
    "marketplace": false,
-   "lastChecked": "2026-12-26T08:34:26.512Z",
+   "lastChecked": "2026-12-26T15:15:40.565Z",
    "title": "CHASE 2 PLUS Mips | Skíðahjálmur",
    "available": true,
    "wasPrice": null,
@@ -108,7 +120,13 @@
    "maxAt": "2026-11-10T12:13:01.345Z",
    "minAt": "2026-11-10T13:48:31.742Z",
    "previous": 17156,
-   "previousAt": "2026-11-10T13:48:31.742Z"
+   "previousAt": "2026-11-10T13:48:31.742Z",
+   "flags": [
+    {
+     "type": "gervi",
+     "text": "Verðið var hækkað fyrir afsláttardaginn: það var 17.156 kr. fyrr á tímabilinu, svo „tilboðið“ er ekki lægra en það."
+    }
+   ]
   },
   "9d3c7bf3e2": {
    "productId": "milwaukee-hjolsog-wfso",
@@ -117,7 +135,7 @@
    "store": "rubix.is",
    "storeName": "rubix.is",
    "marketplace": false,
-   "lastChecked": "2026-12-26T08:34:36.467Z",
+   "lastChecked": "2026-12-26T15:15:36.020Z",
    "title": "Hjólsög M18 FUEL™ FCS552-0 165mm",
    "available": true,
    "wasPrice": 77990,
@@ -139,7 +157,7 @@
    "store": "husa.is",
    "storeName": "Húsasmiðjan",
    "marketplace": false,
-   "lastChecked": "2026-12-26T08:34:37.868Z",
+   "lastChecked": "2026-12-26T15:15:44.892Z",
    "title": "Hjólsög 18V 165mm Milwaukee FCS552-0 Basic - Húsasmiðjan",
    "available": false,
    "memberPrice": null,
@@ -152,7 +170,13 @@
    "maxAt": "2026-11-16T02:40:09.006Z",
    "minAt": "2026-11-13T16:13:41.270Z",
    "previous": 59918,
-   "previousAt": "2026-11-19T04:38:30.719Z"
+   "previousAt": "2026-11-19T04:38:30.719Z",
+   "flags": [
+    {
+     "type": "gervi",
+     "text": "Verðið var hækkað fyrir afsláttardaginn: það var 59.918 kr. fyrr á tímabilinu, svo „tilboðið“ er ekki lægra en það."
+    }
+   ]
   },
   "85d9efc5f0": {
    "productId": "brooks-glycerin-23",
@@ -161,7 +185,7 @@
    "store": "brooksrunning.is",
    "storeName": "Brooks",
    "marketplace": false,
-   "lastChecked": "2026-12-26T08:34:48.101Z",
+   "lastChecked": "2026-12-26T15:15:47.728Z",
    "title": "Glycerin 23",
    "available": true,
    "wasPrice": null,
@@ -174,7 +198,13 @@
    "maxAt": "2026-11-23T10:42:13.243Z",
    "minAt": "2026-11-23T12:01:03.976Z",
    "previous": 19990,
-   "previousAt": "2026-11-23T12:01:03.976Z"
+   "previousAt": "2026-11-23T12:01:03.976Z",
+   "flags": [
+    {
+     "type": "gervi",
+     "text": "Verðið var hækkað fyrir afsláttardaginn: það var 19.990 kr. fyrr á tímabilinu, svo „tilboðið“ er ekki lægra en það."
+    }
+   ]
   },
   "3172753d3d": {
    "productId": "chase-2-plus-mips-skidahjalmur-m2d4",
@@ -183,7 +213,7 @@
    "store": "markid.is",
    "storeName": "Markið",
    "marketplace": false,
-   "lastChecked": "2026-12-26T08:34:27.376Z",
+   "lastChecked": "2026-12-26T15:15:53.113Z",
    "title": "CHASE 2 PLUS Mips | Skíðahjálmur",
    "available": true,
    "wasPrice": null,
@@ -196,7 +226,13 @@
    "maxAt": "2026-11-12T01:13:19.559Z",
    "minAt": "2026-11-11T17:35:50.654Z",
    "previous": 17156,
-   "previousAt": "2026-11-11T17:35:50.654Z"
+   "previousAt": "2026-11-11T17:35:50.654Z",
+   "flags": [
+    {
+     "type": "gervi",
+     "text": "Verðið var hækkað fyrir afsláttardaginn: það var 17.156 kr. fyrr á tímabilinu, svo „tilboðið“ er ekki lægra en það."
+    }
+   ]
   },
   "a76034138f": {
    "productId": "brooks-glycerin-23",
@@ -205,7 +241,7 @@
    "store": "brooksrunning.is",
    "storeName": "Brooks",
    "marketplace": false,
-   "lastChecked": "2026-12-26T08:34:55.412Z",
+   "lastChecked": "2026-12-26T15:15:56.705Z",
    "title": "Glycerin 23",
    "available": true,
    "wasPrice": null,
@@ -218,7 +254,13 @@
    "maxAt": "2026-11-11T17:36:01.460Z",
    "minAt": "2026-11-23T10:42:22.829Z",
    "previous": 19990,
-   "previousAt": "2026-11-23T10:42:22.829Z"
+   "previousAt": "2026-11-23T10:42:22.829Z",
+   "flags": [
+    {
+     "type": "gervi",
+     "text": "Verðið var hækkað fyrir afsláttardaginn: það var 19.990 kr. fyrr á tímabilinu, svo „tilboðið“ er ekki lægra en það."
+    }
+   ]
   },
   "0eb9fa74f4": {
    "productId": "chase-2-plus-mips-skidahjalmur-m2d4",
@@ -227,7 +269,7 @@
    "store": "markid.is",
    "storeName": "Markið",
    "marketplace": false,
-   "lastChecked": "2026-12-26T08:34:28.899Z",
+   "lastChecked": "2026-12-26T15:16:05.358Z",
    "title": "CHASE 2 PLUS Mips | Skíðahjálmur",
    "available": true,
    "wasPrice": null,
@@ -240,7 +282,13 @@
    "maxAt": "2026-11-12T01:13:32.004Z",
    "minAt": "2026-11-11T17:36:03.102Z",
    "previous": 17156,
-   "previousAt": "2026-11-11T17:36:03.102Z"
+   "previousAt": "2026-11-11T17:36:03.102Z",
+   "flags": [
+    {
+     "type": "gervi",
+     "text": "Verðið var hækkað fyrir afsláttardaginn: það var 17.156 kr. fyrr á tímabilinu, svo „tilboðið“ er ekki lægra en það."
+    }
+   ]
   },
   "de28ae27af": {
    "productId": "brooks-glycerin-23",
@@ -249,7 +297,7 @@
    "store": "brooksrunning.is",
    "storeName": "Brooks",
    "marketplace": false,
-   "lastChecked": "2026-12-26T08:35:02.426Z",
+   "lastChecked": "2026-12-26T15:16:06.219Z",
    "title": "Glycerin 23",
    "available": true,
    "wasPrice": null,
@@ -262,7 +310,13 @@
    "maxAt": "2026-11-11T17:36:12.134Z",
    "minAt": "2026-11-23T10:42:30.047Z",
    "previous": 19990,
-   "previousAt": "2026-11-23T10:42:30.047Z"
+   "previousAt": "2026-11-23T10:42:30.047Z",
+   "flags": [
+    {
+     "type": "gervi",
+     "text": "Verðið var hækkað fyrir afsláttardaginn: það var 19.990 kr. fyrr á tímabilinu, svo „tilboðið“ er ekki lægra en það."
+    }
+   ]
   },
   "09bdc21319": {
    "productId": "brooks-glycerin-23",
@@ -271,7 +325,7 @@
    "store": "brooksrunning.is",
    "storeName": "Brooks",
    "marketplace": false,
-   "lastChecked": "2026-12-26T08:35:09.213Z",
+   "lastChecked": "2026-12-26T15:16:13.684Z",
    "title": "Glycerin GTS 23",
    "available": true,
    "wasPrice": null,
@@ -284,7 +338,13 @@
    "maxAt": "2026-11-11T17:36:20.356Z",
    "minAt": "2026-11-23T10:42:38.174Z",
    "previous": 19990,
-   "previousAt": "2026-11-23T10:42:38.174Z"
+   "previousAt": "2026-11-23T10:42:38.174Z",
+   "flags": [
+    {
+     "type": "gervi",
+     "text": "Verðið var hækkað fyrir afsláttardaginn: það var 19.990 kr. fyrr á tímabilinu, svo „tilboðið“ er ekki lægra en það."
+    }
+   ]
   },
   "7ae6252d28": {
    "productId": "brooks-glycerin-23",
@@ -293,7 +353,7 @@
    "store": "brooksrunning.is",
    "storeName": "Brooks",
    "marketplace": false,
-   "lastChecked": "2026-12-26T08:35:16.944Z",
+   "lastChecked": "2026-12-26T15:16:22.297Z",
    "title": "Glycerin GTS 23",
    "available": true,
    "wasPrice": null,
@@ -306,7 +366,13 @@
    "maxAt": "2026-11-11T17:36:30.138Z",
    "minAt": "2026-11-23T12:01:33.382Z",
    "previous": 19990,
-   "previousAt": "2026-11-23T12:01:33.382Z"
+   "previousAt": "2026-11-23T12:01:33.382Z",
+   "flags": [
+    {
+     "type": "gervi",
+     "text": "Verðið var hækkað fyrir afsláttardaginn: það var 19.990 kr. fyrr á tímabilinu, svo „tilboðið“ er ekki lægra en það."
+    }
+   ]
   },
   "148f66dd65": {
    "productId": "brooks-glycerin-23",
@@ -315,7 +381,7 @@
    "store": "brooksrunning.is",
    "storeName": "Brooks",
    "marketplace": false,
-   "lastChecked": "2026-12-26T08:35:24.110Z",
+   "lastChecked": "2026-12-26T15:16:29.740Z",
    "title": "Glycerin GTS 23",
    "available": true,
    "wasPrice": null,
@@ -328,7 +394,13 @@
    "maxAt": "2026-11-11T17:36:39.039Z",
    "minAt": "2026-11-23T12:01:40.178Z",
    "previous": 29990,
-   "previousAt": "2026-11-23T12:01:40.178Z"
+   "previousAt": "2026-11-23T12:01:40.178Z",
+   "flags": [
+    {
+     "type": "gervi",
+     "text": "Verðið var hækkað fyrir afsláttardaginn: það var 29.990 kr. fyrr á tímabilinu, svo „tilboðið“ er ekki lægra en það."
+    }
+   ]
   },
   "57dffa218f": {
    "productId": "hoka-clifton-herra-40-2-3-fyy6",
@@ -337,10 +409,10 @@
    "store": "sportis.is",
    "storeName": "sportis.is",
    "marketplace": false,
-   "lastChecked": "2026-12-26T08:34:29.499Z",
+   "lastChecked": "2026-12-26T15:15:50.470Z",
    "title": "Hoka Clifton 10 Herra",
    "available": true,
-   "wasPrice": null,
+   "wasPrice": 990,
    "memberPrice": null,
    "source": "json-ld",
    "current": 25592,
@@ -357,7 +429,7 @@
    "store": "gongugreining.is",
    "storeName": "gongugreining.is",
    "marketplace": false,
-   "lastChecked": "2026-12-26T08:34:30.204Z",
+   "lastChecked": "2026-12-26T15:15:51.917Z",
    "title": "Hoka Clifton 10 Herra Hlutlaus höggdempandi",
    "available": true,
    "wasPrice": null,
@@ -370,7 +442,13 @@
    "maxAt": "2026-11-16T10:51:20.417Z",
    "minAt": "2026-11-26T15:38:48.871Z",
    "previous": 26242,
-   "previousAt": "2026-11-26T15:38:48.871Z"
+   "previousAt": "2026-11-26T15:38:48.871Z",
+   "flags": [
+    {
+     "type": "gervi",
+     "text": "Verðið var hækkað fyrir afsláttardaginn: það var 26.242 kr. fyrr á tímabilinu, svo „tilboðið“ er ekki lægra en það."
+    }
+   ]
   },
   "8f737ec7df": {
    "productId": "kitchenaid-artisan-6eex",
@@ -379,7 +457,7 @@
    "store": "rafland.is",
    "storeName": "Rafland",
    "marketplace": false,
-   "lastChecked": "2026-12-26T08:34:44.622Z",
+   "lastChecked": "2026-12-26T15:15:45.183Z",
    "title": "Kitchenaid Hrærivél 125 Pistasíugræn",
    "available": true,
    "wasPrice": 114995,
@@ -401,7 +479,7 @@
    "store": "husa.is",
    "storeName": "Húsasmiðjan",
    "marketplace": false,
-   "lastChecked": "2026-12-26T08:34:38.607Z",
+   "lastChecked": "2026-12-26T15:15:45.454Z",
    "title": "Hrærivél KitchenAid Artisan 125 svört",
    "available": false,
    "wasPrice": 108900,
@@ -430,7 +508,7 @@
    "store": "byggtogbuid.is",
    "storeName": "Byggt og búið",
    "marketplace": false,
-   "lastChecked": "2026-12-26T08:34:37.548Z",
+   "lastChecked": "2026-12-26T15:15:52.977Z",
    "title": "Kitchenaid Hrærivél 125 Djúpblá",
    "available": true,
    "wasPrice": null,
@@ -443,7 +521,13 @@
    "maxAt": "2026-11-23T17:43:56.583Z",
    "minAt": "2026-11-26T02:40:41.338Z",
    "previous": 91996,
-   "previousAt": "2026-11-26T02:40:41.338Z"
+   "previousAt": "2026-11-26T02:40:41.338Z",
+   "flags": [
+    {
+     "type": "gervi",
+     "text": "Verðið var hækkað fyrir afsláttardaginn: það var 91.996 kr. fyrr á tímabilinu, svo „tilboðið“ er ekki lægra en það."
+    }
+   ]
   },
   "e6dfc11e1c": {
    "productId": "kitchenaid-artisan-6eex",
@@ -452,7 +536,7 @@
    "store": "husa.is",
    "storeName": "Húsasmiðjan",
    "marketplace": false,
-   "lastChecked": "2026-12-26T08:34:48.212Z",
+   "lastChecked": "2026-12-26T15:15:55.848Z",
    "title": "Hrærivél KitchenAid Artisan 125 4,8L svört mött - Húsasmiðjan",
    "available": false,
    "wasPrice": null,
@@ -465,7 +549,13 @@
    "maxAt": "2026-12-01T04:03:52.909Z",
    "minAt": "2026-11-23T20:16:10.557Z",
    "previous": 86175,
-   "previousAt": "2026-11-23T20:16:10.557Z"
+   "previousAt": "2026-11-23T20:16:10.557Z",
+   "flags": [
+    {
+     "type": "gervi",
+     "text": "Verðið var hækkað fyrir afsláttardaginn: það var 86.175 kr. fyrr á tímabilinu, svo „tilboðið“ er ekki lægra en það."
+    }
+   ]
   },
   "03671588d8": {
    "productId": "kitchenaid-artisan-6eex",
@@ -474,7 +564,7 @@
    "store": "husa.is",
    "storeName": "Húsasmiðjan",
    "marketplace": false,
-   "lastChecked": "2026-12-26T08:34:57.057Z",
+   "lastChecked": "2026-12-26T15:16:04.754Z",
    "title": "Hrærivél KitchenAid Artisan 125 4,8L hvít - Húsasmiðjan",
    "available": false,
    "wasPrice": null,
@@ -487,7 +577,13 @@
    "maxAt": "2026-12-01T04:03:59.906Z",
    "minAt": "2026-11-23T20:16:17.619Z",
    "previous": 86175,
-   "previousAt": "2026-11-23T20:16:17.619Z"
+   "previousAt": "2026-11-23T20:16:17.619Z",
+   "flags": [
+    {
+     "type": "gervi",
+     "text": "Verðið var hækkað fyrir afsláttardaginn: það var 86.175 kr. fyrr á tímabilinu, svo „tilboðið“ er ekki lægra en það."
+    }
+   ]
   },
   "bb5c97b6a8": {
    "productId": "kenwood-kmix-4ngi",
@@ -496,7 +592,7 @@
    "store": "ht.is",
    "storeName": "Heimilistæki",
    "marketplace": false,
-   "lastChecked": "2026-12-26T08:34:43.856Z",
+   "lastChecked": "2026-12-26T15:15:44.741Z",
    "title": "Kenwood KMIX hrærivél svört",
    "available": false,
    "wasPrice": 59995,
@@ -509,7 +605,13 @@
    "maxAt": "2026-11-23T20:31:02.551Z",
    "minAt": "2026-11-26T02:40:27.280Z",
    "previous": 59995,
-   "previousAt": "2026-12-01T04:03:50.003Z"
+   "previousAt": "2026-12-01T04:03:50.003Z",
+   "flags": [
+    {
+     "type": "gervi",
+     "text": "Verðið var hækkað fyrir afsláttardaginn: það var 50.996 kr. fyrr á tímabilinu, svo „tilboðið“ er ekki lægra en það."
+    }
+   ]
   },
   "1cc39aa6a6": {
    "productId": "kenwood-kmix-4ngi",
@@ -518,7 +620,7 @@
    "store": "ormsson.is",
    "storeName": "Ormsson",
    "marketplace": false,
-   "lastChecked": "2026-12-26T08:34:38.778Z",
+   "lastChecked": "2026-12-26T15:15:52.722Z",
    "title": "Kenwood hrærivél kMix – Kremuð",
    "available": true,
    "wasPrice": null,
@@ -531,7 +633,13 @@
    "maxAt": "2026-12-02T13:13:29.676Z",
    "minAt": "2026-11-25T12:04:19.400Z",
    "previous": 49990,
-   "previousAt": "2026-11-25T12:04:19.400Z"
+   "previousAt": "2026-11-25T12:04:19.400Z",
+   "flags": [
+    {
+     "type": "gervi",
+     "text": "Verðið var hækkað fyrir afsláttardaginn: það var 49.990 kr. fyrr á tímabilinu, svo „tilboðið“ er ekki lægra en það."
+    }
+   ]
   },
   "89ab9a52e3": {
    "productId": "kenwood-kmix-4ngi",
@@ -540,7 +648,7 @@
    "store": "ormsson.is",
    "storeName": "Ormsson",
    "marketplace": false,
-   "lastChecked": "2026-12-26T08:34:41.766Z",
+   "lastChecked": "2026-12-26T15:15:55.770Z",
    "title": "Kenwood hrærivél kMix – Svört",
    "available": true,
    "wasPrice": null,
@@ -553,7 +661,13 @@
    "maxAt": "2026-12-02T13:13:32.652Z",
    "minAt": "2026-11-25T12:04:22.403Z",
    "previous": 49990,
-   "previousAt": "2026-11-25T12:04:22.403Z"
+   "previousAt": "2026-11-25T12:04:22.403Z",
+   "flags": [
+    {
+     "type": "gervi",
+     "text": "Verðið var hækkað fyrir afsláttardaginn: það var 49.990 kr. fyrr á tímabilinu, svo „tilboðið“ er ekki lægra en það."
+    }
+   ]
   },
   "1a244bc20f": {
    "productId": "kenwood-kmix-4ngi",
@@ -562,7 +676,7 @@
    "store": "byggtogbuid.is",
    "storeName": "Byggt og búið",
    "marketplace": false,
-   "lastChecked": "2026-12-26T08:34:44.485Z",
+   "lastChecked": "2026-12-26T15:15:59.436Z",
    "title": "Kenwood KMIX hrærivél svört",
    "available": false,
    "wasPrice": null,
@@ -575,7 +689,13 @@
    "maxAt": "2026-11-23T20:31:23.126Z",
    "minAt": "2026-11-26T02:40:52.597Z",
    "previous": 50996,
-   "previousAt": "2026-11-26T02:40:52.597Z"
+   "previousAt": "2026-11-26T02:40:52.597Z",
+   "flags": [
+    {
+     "type": "gervi",
+     "text": "Verðið var hækkað fyrir afsláttardaginn: það var 50.996 kr. fyrr á tímabilinu, svo „tilboðið“ er ekki lægra en það."
+    }
+   ]
   }
  },
  "products": {
@@ -592,7 +712,7 @@
    "max": 34990,
    "maxAt": "2026-11-09T12:23:28.364Z",
    "maxStore": "Brooks",
-   "checkedAt": "2026-12-26T08:35:24.112Z",
+   "checkedAt": "2026-12-26T15:16:29.743Z",
    "previous": 19990,
    "previousAt": "2026-11-23T10:42:52.728Z"
   },
@@ -609,7 +729,7 @@
    "max": 159995,
    "maxAt": "2026-11-09T22:38:25.820Z",
    "maxStore": "ELKO",
-   "checkedAt": "2026-12-26T08:35:24.112Z",
+   "checkedAt": "2026-12-26T15:16:29.743Z",
    "previous": 159995,
    "previousAt": "2026-12-21T07:12:00.778Z"
   },
@@ -626,7 +746,7 @@
    "max": 21995,
    "maxAt": "2026-11-10T12:13:01.662Z",
    "maxStore": "Markið",
-   "checkedAt": "2026-12-26T08:35:24.112Z",
+   "checkedAt": "2026-12-26T15:16:29.743Z",
    "previous": 17156,
    "previousAt": "2026-11-10T13:48:34.529Z"
   },
@@ -643,7 +763,7 @@
    "max": 77990,
    "maxAt": "2026-11-10T20:59:58.433Z",
    "maxStore": "rubix.is",
-   "checkedAt": "2026-12-26T08:35:24.112Z",
+   "checkedAt": "2026-12-26T15:16:29.743Z",
    "previous": 77990,
    "previousAt": "2026-12-04T05:18:50.705Z"
   },
@@ -660,7 +780,7 @@
    "max": 25592,
    "maxAt": "2026-11-16T10:52:04.845Z",
    "maxStore": "sportis.is",
-   "checkedAt": "2026-12-26T08:35:24.112Z"
+   "checkedAt": "2026-12-26T15:16:29.743Z"
   },
   "kitchenaid-artisan-6eex": {
    "since": "2026-11-25T12:05:00.246Z",
@@ -675,7 +795,7 @@
    "max": 114995,
    "maxAt": "2026-12-01T04:04:32.276Z",
    "maxStore": "Byggt og búið",
-   "checkedAt": "2026-12-26T08:35:24.112Z",
+   "checkedAt": "2026-12-26T15:16:29.743Z",
    "previous": 114995,
    "previousAt": "2026-12-01T04:04:32.276Z"
   },
@@ -692,10 +812,10 @@
    "max": 69990,
    "maxAt": "2026-12-03T07:31:00.153Z",
    "maxStore": "Ormsson",
-   "checkedAt": "2026-12-26T08:35:24.112Z",
+   "checkedAt": "2026-12-26T15:16:29.743Z",
    "previous": 59995,
    "previousAt": "2026-12-02T13:14:17.791Z"
   }
  },
- "updatedAt": "2026-12-26T08:35:24.112Z"
+ "updatedAt": "2026-12-26T15:16:29.743Z"
 }

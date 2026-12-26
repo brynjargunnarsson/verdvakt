@@ -9,58 +9,14 @@
  "codes": [
   "KIT-5KSM125"
  ],
- "searchedAt": "2026-12-22T14:53:40.929Z",
- "storesSearched": 75,
+ "searchedAt": "2026-12-26T15:26:42.064Z",
+ "storesSearched": 63,
  "storesFailed": [
   {
-   "domain": "ht.is",
-   "error": "HTTP 403"
-  },
-  {
-   "domain": "tl.is",
-   "error": "HTTP 403"
-  },
-  {
-   "domain": "computer.is",
-   "error": "HTTP 403"
-  },
-  {
-   "domain": "utilif.is",
-   "error": "HTTP 403"
-  },
-  {
-   "domain": "samsungsetrid.is",
-   "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://samsungsetrid.is/\nCall log:\n  - navigating to \"https://samsungsetrid.is"
-  },
-  {
-   "domain": "byggtogbuid.is",
-   "error": "HTTP 403"
-  },
-  {
-   "domain": "www.rafland.is",
-   "error": "HTTP 403"
-  },
-  {
-   "domain": "www.penninn.is",
-   "error": "HTTP 403"
-  },
-  {
-   "domain": "a4.is",
-   "error": "HTTP 403"
-  },
-  {
-   "domain": "kunigund.is",
-   "error": "HTTP 403"
-  },
-  {
-   "domain": "www.lyfogheilsa.is",
-   "error": "HTTP 429"
-  },
-  {
-   "domain": "aha.is",
-   "error": "HTTP 403"
+   "domain": "cintamani.is",
+   "error": "HTTP 525"
   }
  ],
- "seconds": 780,
+ "seconds": 520,
  "results": []
 }
