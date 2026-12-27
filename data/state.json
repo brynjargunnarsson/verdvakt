@@ -10,29 +10,38 @@
   "kenwood-kmix-4ngi": "2026-12-26T15:35:21.195Z"
  },
  "lastSaleScan": {
-  "elko.is": "2026-12-26T23:38:20.547Z",
+  "elko.is": "2026-12-27T02:53:18.788Z",
   "kd.is": "2026-12-26T23:38:21.275Z",
   "computer.is": "2026-11-28T14:55:15.173Z",
-  "www.ormsson.is": "2026-12-26T23:38:14.517Z",
+  "www.ormsson.is": "2026-12-27T02:53:12.248Z",
   "www.hagkaup.is": "2026-12-26T23:38:27.059Z",
   "heimkaup.is": "2026-12-26T23:38:35.578Z",
   "www.tolvutek.is": "2026-12-26T23:38:46.892Z",
   "kokka.is": "2026-12-26T23:38:42.180Z",
   "www.ilva.is": "2026-12-26T23:38:48.093Z",
   "hrim.is": "2026-12-26T23:38:42.040Z",
-  "www.husa.is": "2026-12-26T23:39:11.491Z",
+  "www.husa.is": "2026-12-27T02:53:36.484Z",
   "byko.is": "2026-12-26T23:39:10.627Z",
   "www.epal.is": "2026-12-26T23:39:08.291Z",
   "snuran.is": "2026-12-26T23:38:36.943Z",
   "oskaskrin.is": "2026-12-26T23:39:23.055Z",
   "gjafabref.is": "2026-12-26T23:39:17.559Z",
   "hopkaup.is": "2026-12-26T23:39:41.043Z",
-  "brooksrunning.is": "2026-12-26T23:39:25.314Z",
+  "brooksrunning.is": "2026-12-27T02:53:40.571Z",
   "utilif.is": "2026-11-26T14:26:23.107Z",
   "tl.is": "2026-11-26T14:26:56.872Z",
   "ht.is": "2026-11-26T12:47:23.128Z"
  },
  "runs": [
+  {
+   "at": "2026-12-27T02:53:40.575Z",
+   "mode": "afsláttur",
+   "checked": 26,
+   "changed": 1,
+   "drops": 1,
+   "errors": 3,
+   "seconds": 91
+  },
   {
    "at": "2026-12-27T00:18:54.267Z",
    "mode": "afsláttur",
@@ -923,19 +932,10 @@
    "drops": 0,
    "errors": 1,
    "seconds": 62
-  },
-  {
-   "at": "2026-12-02T13:14:17.797Z",
-   "mode": "venjulegt",
-   "checked": 26,
-   "changed": 2,
-   "drops": 0,
-   "errors": 1,
-   "seconds": 62
   }
  ],
- "lastRun": "2026-12-26T23:38:10.131Z",
- "lastFinished": "2026-12-27T00:18:54.267Z",
+ "lastRun": "2026-12-27T02:53:07.192Z",
+ "lastFinished": "2026-12-27T02:53:40.575Z",
  "lastMorning": "2026-11-30",
  "alerts": {
   "brooks-glycerin-23": {
@@ -948,7 +948,9 @@
    "active": false
   },
   "kenwood-kmix-4ngi": {
-   "active": false
+   "active": true,
+   "lastPrice": 44990,
+   "lastAt": "2026-12-27T02:53:40.575Z"
   },
   "samsung-the-frame-43-guax": {
    "active": true,
@@ -966,5 +968,7 @@
    "lastPrice": 91996
   }
  },
- "pendingAlerts": []
+ "pendingAlerts": [
+  "kenwood-kmix-4ngi"
+ ]
 }

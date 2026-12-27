@@ -1,6 +1,57 @@
 {
  "items": [
   {
+   "id": "e93710f76c",
+   "at": "2026-12-27T02:53:40.575Z",
+   "type": "lækkanir",
+   "event": "Jóla- og janúarútsölur",
+   "changes": [
+    {
+     "productId": "kenwood-kmix-4ngi",
+     "name": "Kenwood Kmix",
+     "store": "ormsson.is",
+     "storeName": "Ormsson",
+     "url": "https://ormsson.is/product/kenwood-kmix-hraerivel-svort/?utm_source=Ja.is&utm_campaign=ja-feed&utm_medium=cpc&utm_term=adtribes",
+     "from": 69990,
+     "to": 44990,
+     "pct": -35.7,
+     "newLow": true,
+     "suspect": false,
+     "target": 49000,
+     "marketplace": false
+    }
+   ]
+  },
+  {
+   "id": "67863781da",
+   "at": "2026-12-27T02:53:40.575Z",
+   "type": "tilkynning",
+   "held": true,
+   "events": [
+    {
+     "productId": "kenwood-kmix-4ngi",
+     "name": "Kenwood Kmix",
+     "price": 44990,
+     "store": "Ormsson",
+     "url": "https://ormsson.is/product/kenwood-kmix-hraerivel-svort/?utm_source=Ja.is&utm_campaign=ja-feed&utm_medium=cpc&utm_term=adtribes",
+     "baseline": 69990,
+     "reasons": [
+      {
+       "type": "verð",
+       "target": 49000
+      },
+      {
+       "type": "prósenta",
+       "pct": 25,
+       "baseline": 69990,
+       "drop": 35.7
+      }
+     ],
+     "suspect": false
+    }
+   ]
+  },
+  {
    "id": "6d603df9a6",
    "at": "2026-12-25T08:56:40.570Z",
    "type": "lækkanir",
