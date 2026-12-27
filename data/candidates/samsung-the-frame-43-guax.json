@@ -12,7 +12,7 @@
  "codes": [
   "TQ43LS03HEUXXC"
  ],
- "searchedAt": "2026-12-26T20:07:33.649Z",
+ "searchedAt": "2026-12-27T21:45:01.132Z",
  "storesSearched": 62,
  "storesFailed": [
   {
@@ -20,7 +20,7 @@
    "error": "HTTP 403"
   }
  ],
- "seconds": 1438,
+ "seconds": 1032,
  "results": [
   {
    "url": "https://bland.is/til-solu/raftaeki/sjonvarp-og-hljod/samsung-frame-65/5308609/",
@@ -31,22 +31,9 @@
    "score": 0.67,
    "marketplace": true,
    "foundAt": "2026-11-28T19:15:47.214Z",
-   "seenAt": "2026-12-26T20:07:33.649Z",
+   "seenAt": "2026-12-27T21:45:01.132Z",
    "via": "leit",
    "accessory": false
-  },
-  {
-   "url": "https://elko.is/vorur/samsung-43-the-frame-rammi-ljos-vidur-252912/VGSCFA43TKBXC",
-   "store": "elko.is",
-   "storeName": "ELKO",
-   "title": "Samsung 43\" The Frame rammi - Ljós viður",
-   "price": 7995,
-   "score": 1,
-   "marketplace": false,
-   "foundAt": "2026-11-09T22:36:50.417Z",
-   "seenAt": "2026-12-26T20:07:33.649Z",
-   "via": "leit",
-   "accessory": true
   },
   {
    "url": "https://elko.is/vorur/samsung-43-the-frame-rammi-brunn-252902/VGSCFA43BWBXC",
@@ -57,7 +44,20 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-09T22:36:50.417Z",
-   "seenAt": "2026-12-26T20:07:33.649Z",
+   "seenAt": "2026-12-27T21:45:01.132Z",
+   "via": "leit",
+   "accessory": true
+  },
+  {
+   "url": "https://elko.is/vorur/samsung-43-the-frame-rammi-ljos-vidur-252912/VGSCFA43TKBXC",
+   "store": "elko.is",
+   "storeName": "ELKO",
+   "title": "Samsung 43\" The Frame rammi - Ljós viður",
+   "price": 7995,
+   "score": 1,
+   "marketplace": false,
+   "foundAt": "2026-11-09T22:36:50.417Z",
+   "seenAt": "2026-12-27T21:45:01.132Z",
    "via": "leit",
    "accessory": true
   },
@@ -70,7 +70,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-09T22:36:50.417Z",
-   "seenAt": "2026-12-26T20:07:33.649Z",
+   "seenAt": "2026-12-27T21:45:01.132Z",
    "via": "leit",
    "accessory": true
   }
