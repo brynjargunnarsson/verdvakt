@@ -9,14 +9,9 @@
  "codes": [
   "KIT-5KSM125"
  ],
- "searchedAt": "2026-12-26T15:26:42.064Z",
- "storesSearched": 63,
- "storesFailed": [
-  {
-   "domain": "cintamani.is",
-   "error": "HTTP 525"
-  }
- ],
- "seconds": 520,
+ "searchedAt": "2026-12-27T17:08:24.034Z",
+ "storesSearched": 62,
+ "storesFailed": [],
+ "seconds": 530,
  "results": []
 }

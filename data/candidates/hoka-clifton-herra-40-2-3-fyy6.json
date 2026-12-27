@@ -7,14 +7,9 @@
   "Hoka Clifton 10 Herra Hlutlaus höggdempandi"
  ],
  "codes": [],
- "searchedAt": "2026-12-26T15:44:04.848Z",
- "storesSearched": 63,
- "storesFailed": [
-  {
-   "domain": "cintamani.is",
-   "error": "HTTP 525"
-  }
- ],
- "seconds": 524,
+ "searchedAt": "2026-12-27T17:26:10.280Z",
+ "storesSearched": 62,
+ "storesFailed": [],
+ "seconds": 539,
  "results": []
 }

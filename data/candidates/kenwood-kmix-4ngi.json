@@ -9,14 +9,9 @@
  "codes": [
   "DEL-KMX751"
  ],
- "searchedAt": "2026-12-26T15:35:21.194Z",
- "storesSearched": 63,
- "storesFailed": [
-  {
-   "domain": "cintamani.is",
-   "error": "HTTP 525"
-  }
- ],
- "seconds": 519,
+ "searchedAt": "2026-12-27T17:17:11.221Z",
+ "storesSearched": 62,
+ "storesFailed": [],
+ "seconds": 527,
  "results": []
 }
