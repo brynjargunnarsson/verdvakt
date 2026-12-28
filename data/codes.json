@@ -1,13 +1,13 @@
 {
  "elko.is": {
-  "checkedAt": "2026-12-28T01:42:31.737Z",
+  "checkedAt": "2026-12-28T09:43:14.822Z",
   "codes": [],
   "salePages": [
    "https://elko.is/leit?q=%C3%A1%20tilbo%C3%B0i"
   ]
  },
  "kd.is": {
-  "checkedAt": "2026-12-27T21:26:27.737Z",
+  "checkedAt": "2026-12-28T09:43:15.291Z",
   "codes": [],
   "salePages": [
    "https://kd.is/category/30?pc_promo=3%20%C3%A1ra%20%C3%A1byrg%C3%B0"
@@ -21,17 +21,17 @@
   ]
  },
  "www.ormsson.is": {
-  "checkedAt": "2026-12-28T01:42:24.070Z",
+  "checkedAt": "2026-12-28T09:43:07.902Z",
   "codes": [],
   "salePages": []
  },
  "www.hagkaup.is": {
-  "checkedAt": "2026-12-27T21:26:32.963Z",
+  "checkedAt": "2026-12-28T09:43:21.244Z",
   "codes": [],
   "salePages": []
  },
  "heimkaup.is": {
-  "checkedAt": "2026-12-27T21:26:44.291Z",
+  "checkedAt": "2026-12-28T09:43:30.223Z",
   "codes": [],
   "salePages": [
    "https://heimkaup.is/c/great-deals2-2719?showProducts=true?showProducts=true",
@@ -39,7 +39,7 @@
   ]
  },
  "www.tolvutek.is": {
-  "checkedAt": "2026-12-27T21:26:57.669Z",
+  "checkedAt": "2026-12-28T09:43:41.093Z",
   "codes": [
    {
     "code": "ÖLL",
@@ -56,12 +56,12 @@
   ]
  },
  "kokka.is": {
-  "checkedAt": "2026-12-27T21:26:51.329Z",
+  "checkedAt": "2026-12-28T09:43:37.510Z",
   "codes": [],
   "salePages": []
  },
  "www.ilva.is": {
-  "checkedAt": "2026-12-27T21:27:13.642Z",
+  "checkedAt": "2026-12-28T09:44:01.065Z",
   "codes": [],
   "salePages": [
    "https://www.ilva.is/tilbod/utsala/",
@@ -70,21 +70,22 @@
   ]
  },
  "hrim.is": {
-  "checkedAt": "2026-12-27T21:26:49.892Z",
+  "checkedAt": "2026-12-28T09:43:36.975Z",
   "codes": [],
   "salePages": []
  },
  "www.husa.is": {
-  "checkedAt": "2026-12-28T01:42:51.797Z",
+  "checkedAt": "2026-12-28T09:44:13.978Z",
   "codes": [],
   "salePages": [
+   "https://www.husa.is/utsala-arsins/",
    "https://www.husa.is/jolautsala/",
    "https://www.husa.is/eldhus-og-badherbergi/salerni/veggtengd-salerni/wc-laufen-pro-veggskalplusseta-svart-h8669577160001/",
    "https://www.husa.is/eldhus-og-badherbergi/salerni/veggtengd-salerni/wc-veggskal-laufen-pro-rimless/"
   ]
  },
  "byko.is": {
-  "checkedAt": "2026-12-27T21:27:21.002Z",
+  "checkedAt": "2026-12-28T09:44:05.350Z",
   "codes": [],
   "salePages": [
    "https://byko.is/utsala",
@@ -92,7 +93,7 @@
   ]
  },
  "www.epal.is": {
-  "checkedAt": "2026-12-27T21:27:17.695Z",
+  "checkedAt": "2026-12-28T09:44:00.642Z",
   "codes": [],
   "salePages": [
    "https://www.epal.is/collections/tilbod",
@@ -101,7 +102,7 @@
   ]
  },
  "snuran.is": {
-  "checkedAt": "2026-12-27T21:26:43.695Z",
+  "checkedAt": "2026-12-28T09:43:31.956Z",
   "codes": [
    {
     "code": "ÚTSKRIFTIR",
@@ -117,17 +118,17 @@
   "salePages": []
  },
  "oskaskrin.is": {
-  "checkedAt": "2026-12-27T21:27:30.813Z",
+  "checkedAt": "2026-12-28T09:44:17.647Z",
   "codes": [],
   "salePages": []
  },
  "gjafabref.is": {
-  "checkedAt": "2026-12-27T21:27:26.660Z",
+  "checkedAt": "2026-12-28T09:44:20.976Z",
   "codes": [],
   "salePages": []
  },
  "hopkaup.is": {
-  "checkedAt": "2026-12-27T21:27:48.529Z",
+  "checkedAt": "2026-12-28T09:44:37.502Z",
   "codes": [],
   "salePages": [
    "https://hopkaup.is/oll-tilbod",
@@ -139,7 +140,7 @@
   ]
  },
  "brooksrunning.is": {
-  "checkedAt": "2026-12-28T01:42:50.627Z",
+  "checkedAt": "2026-12-28T09:44:38.622Z",
   "codes": [],
   "salePages": [
    "https://brooksrunning.is/vara/hyperion-max-3-6",
