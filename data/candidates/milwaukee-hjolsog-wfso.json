@@ -12,14 +12,9 @@
   "MW-4933493587",
   "FCS552-0"
  ],
- "searchedAt": "2026-12-28T10:07:49.756Z",
+ "searchedAt": "2026-12-29T12:56:32.447Z",
  "storesSearched": 62,
- "storesFailed": [
-  {
-   "domain": "www.att.is",
-   "error": "HTTP 403"
-  }
- ],
- "seconds": 1391,
+ "storesFailed": [],
+ "seconds": 1414,
  "results": []
 }
