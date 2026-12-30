@@ -1,6 +1,104 @@
 {
  "items": [
   {
+   "id": "9187280ff9",
+   "at": "2026-12-30T09:07:01.970Z",
+   "type": "morgunyfirlit",
+   "event": "Jóla- og janúarútsölur",
+   "best": [
+    {
+     "productId": "kenwood-kmix-4ngi",
+     "name": "Kenwood Kmix",
+     "price": 44990,
+     "storeName": "Ormsson",
+     "url": "https://ormsson.is/product/kenwood-kmix-hraerivel-svort/?utm_source=Ja.is&utm_campaign=ja-feed&utm_medium=cpc&utm_term=adtribes",
+     "min": 44990,
+     "previous": 69990
+    },
+    {
+     "productId": "milwaukee-hjolsog-wfso",
+     "name": "Milwaukee Hjólsög",
+     "price": 54590,
+     "storeName": "rubix.is",
+     "url": "https://rubix.is/vorur/MW-4933493587",
+     "min": 54590,
+     "previous": 77990
+    },
+    {
+     "productId": "samsung-the-frame-43-guax",
+     "name": "Samsung the frame 43\"",
+     "price": 119995,
+     "storeName": "Heimilistæki",
+     "url": "https://ht.is/samsung-43-the-frame-qled-uhd-4k-sjonvarp-2026.html",
+     "min": 119995,
+     "previous": 159995
+    },
+    {
+     "productId": "kitchenaid-artisan-6eex",
+     "name": "Kitchenaid artisan",
+     "price": 91996,
+     "storeName": "Rafland",
+     "url": "https://rafland.is/kitchenaid-hrarivel-125-pistasiugran.html",
+     "min": 91996,
+     "previous": 114995
+    },
+    {
+     "productId": "hoka-clifton-herra-40-2-3-fyy6",
+     "name": "Hoka Clifton Herra 40 2/3",
+     "price": 25592,
+     "storeName": "sportis.is",
+     "url": "https://sportis.is/collections/hoka-clifton-10/products/hoka-clifton-10-herrar-2?variant=50318762377498",
+     "min": 25592,
+     "previous": null
+    },
+    {
+     "productId": "chase-2-plus-mips-skidahjalmur-m2d4",
+     "name": "CHASE 2 PLUS Mips | Skíðahjálmur",
+     "price": 21995,
+     "storeName": "Markið",
+     "url": "https://markid.is/products/chase-2-plus-mips-skidahjalmur-3",
+     "min": 17156,
+     "previous": 17156
+    },
+    {
+     "productId": "brooks-glycerin-23",
+     "name": "Brooks Glycerin 23",
+     "price": 34990,
+     "storeName": "Brooks",
+     "url": "https://brooksrunning.is/vara/glycerin-23-8",
+     "min": 19990,
+     "previous": 19990
+    }
+   ],
+   "codes": [
+    {
+     "store": "www.tolvutek.is",
+     "codes": [
+      {
+       "code": "ÖLL",
+       "pct": null,
+       "text": "Previous Next Skoða ÖLL tilboð í Tölvutek Eða skoðaðu heitustu bitana hér að neðan 👇"
+      }
+     ]
+    },
+    {
+     "store": "snuran.is",
+     "codes": [
+      {
+       "code": "ÚTSKRIFTIR",
+       "pct": null,
+       "text": "rslun Snúrunnar og Bústoðar Tökum líka vel á móti ykkur í verslun okkar að Miðhrauni 24, Garðabæ GLUCKIGLUCK KLASSÍK Skoða ÚTSKRIFTIR HUGMYNDIR AF ÚTSKRIFTARGJÖFUM Skoða NÝTT MERKI!! URBAN NATURE CULTURE Skoða Húsgögn Sk"
+      },
+      {
+       "code": "NÝTT",
+       "pct": null,
+       "text": "ykkur í verslun okkar að Miðhrauni 24, Garðabæ GLUCKIGLUCK KLASSÍK Skoða ÚTSKRIFTIR HUGMYNDIR AF ÚTSKRIFTARGJÖFUM Skoða NÝTT MERKI!! URBAN NATURE CULTURE Skoða Húsgögn Skoða Nýjar vörur NÝTT Sérpöntun Calia Calia Italia "
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "bc8f109391",
    "at": "2026-12-29T12:56:32.453Z",
    "type": "morgunyfirlit",

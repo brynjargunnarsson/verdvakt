@@ -8,19 +8,15 @@
   "CHASE 2"
  ],
  "codes": [],
- "searchedAt": "2026-12-29T04:06:54.500Z",
- "storesSearched": 62,
+ "searchedAt": "2026-12-30T09:07:01.967Z",
+ "storesSearched": 63,
  "storesFailed": [
   {
-   "domain": "lindex.is",
-   "error": "HTTP 503"
-  },
-  {
-   "domain": "lyfja.is",
-   "error": "HTTP 429"
+   "domain": "origo.is",
+   "error": "HTTP 404"
   }
  ],
- "seconds": 540,
+ "seconds": 539,
  "results": [
   {
    "url": "https://elko.is/vorur/lexar-microsdxc-silver-plus-v30-64-gb-minnikort-2-stk-426740/LMSSIPL064GB2ANG",
@@ -31,7 +27,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-19T15:47:09.527Z",
-   "seenAt": "2026-12-29T04:06:54.500Z",
+   "seenAt": "2026-12-30T09:07:01.967Z",
    "via": "leit",
    "accessory": false
   },
@@ -44,33 +40,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-29T04:06:54.500Z",
-   "via": "leit",
-   "accessory": false
-  },
-  {
-   "url": "https://www.husa.is/malning/vidarvornfuavorn/thekjandi-vidarvorn/jotun-drygolin-pluss-oljemaling-c-basi-27ltr/",
-   "store": "www.husa.is",
-   "storeName": "Húsasmiðjan",
-   "title": "Jotun Drygolin Pluss Oljemaling C-basi 2,7ltr",
-   "price": 14990,
-   "score": 1,
-   "marketplace": false,
-   "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-29T04:06:54.500Z",
-   "via": "leit",
-   "accessory": false
-  },
-  {
-   "url": "https://www.husa.is/malning/vidarvornfuavorn/thekjandi-vidarvorn/drygolin-pluss-thekjandi-klassik-hvitt-27l/",
-   "store": "www.husa.is",
-   "storeName": "Húsasmiðjan",
-   "title": "Drygolin Pluss þekjandi klassík hvítt 2,7L",
-   "price": 14990,
-   "score": 1,
-   "marketplace": false,
-   "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-29T04:06:54.500Z",
+   "seenAt": "2026-12-30T09:07:01.967Z",
    "via": "leit",
    "accessory": false
   },
@@ -83,7 +53,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-29T04:06:54.500Z",
+   "seenAt": "2026-12-30T09:07:01.967Z",
    "via": "leit",
    "accessory": false
   },
@@ -96,7 +66,33 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-29T04:06:54.500Z",
+   "seenAt": "2026-12-30T09:07:01.967Z",
+   "via": "leit",
+   "accessory": false
+  },
+  {
+   "url": "https://www.husa.is/malning/vidarvornfuavorn/thekjandi-vidarvorn/jotun-drygolin-pluss-oljemaling-c-basi-27ltr/",
+   "store": "www.husa.is",
+   "storeName": "Húsasmiðjan",
+   "title": "Jotun Drygolin Pluss Oljemaling C-basi 2,7ltr",
+   "price": 14990,
+   "score": 1,
+   "marketplace": false,
+   "foundAt": "2026-11-10T12:24:20.378Z",
+   "seenAt": "2026-12-30T09:07:01.967Z",
+   "via": "leit",
+   "accessory": false
+  },
+  {
+   "url": "https://www.husa.is/malning/vidarvornfuavorn/thekjandi-vidarvorn/drygolin-pluss-thekjandi-klassik-hvitt-27l/",
+   "store": "www.husa.is",
+   "storeName": "Húsasmiðjan",
+   "title": "Drygolin Pluss þekjandi klassík hvítt 2,7L",
+   "price": 14990,
+   "score": 1,
+   "marketplace": false,
+   "foundAt": "2026-11-10T12:24:20.378Z",
+   "seenAt": "2026-12-30T09:07:01.967Z",
    "via": "leit",
    "accessory": false
   },
@@ -109,20 +105,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-29T04:06:54.500Z",
-   "via": "leit",
-   "accessory": false
-  },
-  {
-   "url": "https://orninn.is/products/airliner-enduro-plus-xl-2-7-4-0",
-   "store": "orninn.is",
-   "storeName": "Örninn",
-   "title": "Airliner Enduro/Plus XL 2.7-4.0\"",
-   "price": 15990,
-   "score": 1,
-   "marketplace": false,
-   "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-29T04:06:54.500Z",
+   "seenAt": "2026-12-30T09:07:01.967Z",
    "via": "leit",
    "accessory": false
   },
@@ -135,7 +118,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-29T04:06:54.500Z",
+   "seenAt": "2026-12-30T09:07:01.967Z",
    "via": "leit",
    "accessory": false
   },
@@ -148,7 +131,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-29T04:06:54.500Z",
+   "seenAt": "2026-12-30T09:07:01.967Z",
    "via": "leit",
    "accessory": false
   },
@@ -161,7 +144,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-29T04:06:54.500Z",
+   "seenAt": "2026-12-30T09:07:01.967Z",
    "via": "leit",
    "accessory": false
   },
@@ -174,7 +157,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-29T04:06:54.500Z",
+   "seenAt": "2026-12-30T09:07:01.967Z",
    "via": "leit",
    "accessory": false
   },
@@ -187,7 +170,7 @@
    "score": 0.67,
    "marketplace": true,
    "foundAt": "2026-12-29T04:06:54.500Z",
-   "seenAt": "2026-12-29T04:06:54.500Z",
+   "seenAt": "2026-12-30T09:07:01.967Z",
    "via": "leit",
    "accessory": false
   },
@@ -200,20 +183,7 @@
    "score": 0.67,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-29T04:06:54.500Z",
-   "via": "leit",
-   "accessory": false
-  },
-  {
-   "url": "https://bland.is/til-solu/raftaeki/myndavelar/sony-a7r3a-plus-sigma-35mm-f1-2-dg-dn-art/5311727/",
-   "store": "bland.is",
-   "storeName": "Bland (markaðstorg)",
-   "title": "Sony A7R3A plus Sigma 35mm f1.2 DG DN ART",
-   "price": 270000,
-   "score": 0.67,
-   "marketplace": true,
-   "foundAt": "2026-12-29T04:06:54.500Z",
-   "seenAt": "2026-12-29T04:06:54.500Z",
+   "seenAt": "2026-12-30T09:07:01.967Z",
    "via": "leit",
    "accessory": false
   },
@@ -226,7 +196,7 @@
    "score": 0.67,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-29T04:06:54.500Z",
+   "seenAt": "2026-12-30T09:07:01.967Z",
    "via": "leit",
    "accessory": false
   },
@@ -239,7 +209,7 @@
    "score": 0.67,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-29T04:06:54.500Z",
+   "seenAt": "2026-12-30T09:07:01.967Z",
    "via": "leit",
    "accessory": false
   },
@@ -252,7 +222,7 @@
    "score": 0.67,
    "marketplace": true,
    "foundAt": "2026-12-29T04:06:54.500Z",
-   "seenAt": "2026-12-29T04:06:54.500Z",
+   "seenAt": "2026-12-30T09:07:01.967Z",
    "via": "leit",
    "accessory": false
   },
@@ -265,7 +235,7 @@
    "score": 0.67,
    "marketplace": true,
    "foundAt": "2026-12-29T04:06:54.500Z",
-   "seenAt": "2026-12-29T04:06:54.500Z",
+   "seenAt": "2026-12-30T09:07:01.967Z",
    "via": "leit",
    "accessory": false
   },
@@ -278,7 +248,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-12-16T16:28:48.379Z",
-   "seenAt": "2026-12-29T04:06:54.500Z",
+   "seenAt": "2026-12-30T09:07:01.967Z",
    "via": "leit",
    "accessory": true
   },
@@ -291,7 +261,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-29T04:06:54.500Z",
+   "seenAt": "2026-12-30T09:07:01.967Z",
    "via": "leit",
    "accessory": true
   },
@@ -304,20 +274,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-29T04:06:54.500Z",
-   "via": "leit",
-   "accessory": true
-  },
-  {
-   "url": "https://orninn.is/products/hjolastandur-plus-2-5-3-25",
-   "store": "orninn.is",
-   "storeName": "Örninn",
-   "title": "Hjólastandur Plus 2.5-3.25\"",
-   "price": 7490,
-   "score": 1,
-   "marketplace": false,
-   "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-29T04:06:54.500Z",
+   "seenAt": "2026-12-30T09:07:01.967Z",
    "via": "leit",
    "accessory": true
   },
@@ -330,7 +287,7 @@
    "score": 1,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-29T04:06:54.500Z",
+   "seenAt": "2026-12-30T09:07:01.967Z",
    "via": "leit",
    "accessory": true
   },
@@ -343,7 +300,7 @@
    "score": 0.67,
    "marketplace": false,
    "foundAt": "2026-11-10T12:24:20.378Z",
-   "seenAt": "2026-12-29T04:06:54.500Z",
+   "seenAt": "2026-12-30T09:07:01.967Z",
    "via": "leit",
    "accessory": true
   }
