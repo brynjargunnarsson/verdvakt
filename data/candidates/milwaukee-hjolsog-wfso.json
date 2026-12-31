@@ -12,14 +12,18 @@
   "MW-4933493587",
   "FCS552-0"
  ],
- "searchedAt": "2026-12-30T17:30:53.820Z",
+ "searchedAt": "2026-12-31T20:43:14.663Z",
  "storesSearched": 62,
  "storesFailed": [
   {
-   "domain": "orninn.is",
-   "error": "HTTP 502"
+   "domain": "lyfja.is",
+   "error": "HTTP 429"
+  },
+  {
+   "domain": "www.att.is",
+   "error": "HTTP 403"
   }
  ],
- "seconds": 1376,
+ "seconds": 1393,
  "results": []
 }
