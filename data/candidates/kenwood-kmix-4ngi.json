@@ -9,58 +9,22 @@
  "codes": [
   "DEL-KMX751"
  ],
- "searchedAt": "2026-12-30T01:54:49.351Z",
- "storesSearched": 74,
+ "searchedAt": "2026-12-31T03:59:44.198Z",
+ "storesSearched": 64,
  "storesFailed": [
   {
-   "domain": "ht.is",
-   "error": "HTTP 403"
+   "domain": "www.habitat.is",
+   "error": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.habitat.is/\nCall log:\n  - navigating to \"https://www.habitat"
   },
   {
-   "domain": "tl.is",
-   "error": "HTTP 403"
+   "domain": "orninn.is",
+   "error": "page.goto: Timeout 35000ms exceeded.\nCall log:\n  - navigating to \"https://orninn.is/search?q=DEL-KMX751\", waiting until \"domcontentloaded\"\n"
   },
   {
-   "domain": "computer.is",
-   "error": "HTTP 403"
-  },
-  {
-   "domain": "utilif.is",
-   "error": "HTTP 403"
-  },
-  {
-   "domain": "samsungsetrid.is",
-   "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://samsungsetrid.is/\nCall log:\n  - navigating to \"https://samsungsetrid.is"
-  },
-  {
-   "domain": "byggtogbuid.is",
-   "error": "HTTP 403"
-  },
-  {
-   "domain": "www.rafland.is",
-   "error": "HTTP 403"
-  },
-  {
-   "domain": "www.penninn.is",
-   "error": "HTTP 403"
-  },
-  {
-   "domain": "a4.is",
-   "error": "HTTP 403"
-  },
-  {
-   "domain": "kunigund.is",
-   "error": "HTTP 403"
-  },
-  {
-   "domain": "www.lyfogheilsa.is",
-   "error": "HTTP 429"
-  },
-  {
-   "domain": "aha.is",
-   "error": "HTTP 403"
+   "domain": "sm.is",
+   "error": "HTTP 404"
   }
  ],
- "seconds": 544,
+ "seconds": 524,
  "results": []
 }
