@@ -9,22 +9,9 @@
  "codes": [
   "DEL-KMX751"
  ],
- "searchedAt": "2026-12-31T03:59:44.198Z",
- "storesSearched": 64,
- "storesFailed": [
-  {
-   "domain": "www.habitat.is",
-   "error": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.habitat.is/\nCall log:\n  - navigating to \"https://www.habitat"
-  },
-  {
-   "domain": "orninn.is",
-   "error": "page.goto: Timeout 35000ms exceeded.\nCall log:\n  - navigating to \"https://orninn.is/search?q=DEL-KMX751\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-   "domain": "sm.is",
-   "error": "HTTP 404"
-  }
- ],
- "seconds": 524,
+ "searchedAt": "2027-01-01T09:59:34.508Z",
+ "storesSearched": 62,
+ "storesFailed": [],
+ "seconds": 514,
  "results": []
 }

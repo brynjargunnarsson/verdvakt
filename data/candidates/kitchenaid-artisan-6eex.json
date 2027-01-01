@@ -9,18 +9,9 @@
  "codes": [
   "KIT-5KSM125"
  ],
- "searchedAt": "2026-12-31T03:50:59.732Z",
- "storesSearched": 64,
- "storesFailed": [
-  {
-   "domain": "www.habitat.is",
-   "error": "page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.habitat.is/\nCall log:\n  - navigating to \"https://www.habitat"
-  },
-  {
-   "domain": "sm.is",
-   "error": "HTTP 404"
-  }
- ],
- "seconds": 524,
+ "searchedAt": "2027-01-01T09:51:00.439Z",
+ "storesSearched": 62,
+ "storesFailed": [],
+ "seconds": 511,
  "results": []
 }
