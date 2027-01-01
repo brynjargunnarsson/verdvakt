@@ -1,13 +1,13 @@
 {
  "elko.is": {
-  "checkedAt": "2026-12-31T20:12:17.695Z",
+  "checkedAt": "2027-01-01T01:39:42.399Z",
   "codes": [],
   "salePages": [
    "https://elko.is/leit?q=%C3%A1%20tilbo%C3%B0i"
   ]
  },
  "kd.is": {
-  "checkedAt": "2026-12-31T12:12:29.945Z",
+  "checkedAt": "2027-01-01T01:39:40.865Z",
   "codes": [],
   "salePages": [
    "https://kd.is/category/30?pc_promo=3%20%C3%A1ra%20%C3%A1byrg%C3%B0"
@@ -19,17 +19,17 @@
   "salePages": []
  },
  "www.ormsson.is": {
-  "checkedAt": "2026-12-31T20:12:10.663Z",
+  "checkedAt": "2027-01-01T01:39:33.162Z",
   "codes": [],
   "salePages": []
  },
  "www.hagkaup.is": {
-  "checkedAt": "2026-12-31T12:12:35.365Z",
+  "checkedAt": "2027-01-01T01:39:47.234Z",
   "codes": [],
   "salePages": []
  },
  "heimkaup.is": {
-  "checkedAt": "2026-12-31T12:12:55.982Z",
+  "checkedAt": "2027-01-01T01:40:05.577Z",
   "codes": [],
   "salePages": [
    "https://heimkaup.is/c/new-year-s-deals-11685?showProducts=true?showProducts=true",
@@ -38,7 +38,7 @@
   ]
  },
  "www.tolvutek.is": {
-  "checkedAt": "2026-12-31T12:12:57.934Z",
+  "checkedAt": "2027-01-01T01:40:06.575Z",
   "codes": [
    {
     "code": "ÖLL",
@@ -56,12 +56,12 @@
   ]
  },
  "kokka.is": {
-  "checkedAt": "2026-12-31T12:12:52.618Z",
+  "checkedAt": "2027-01-01T01:40:05.327Z",
   "codes": [],
   "salePages": []
  },
  "www.ilva.is": {
-  "checkedAt": "2026-12-31T12:13:19.333Z",
+  "checkedAt": "2027-01-01T01:40:32.294Z",
   "codes": [],
   "salePages": [
    "https://www.ilva.is/tilbod/utsala/",
@@ -70,12 +70,12 @@
   ]
  },
  "hrim.is": {
-  "checkedAt": "2026-12-31T12:13:03.989Z",
+  "checkedAt": "2027-01-01T01:40:10.973Z",
   "codes": [],
   "salePages": []
  },
  "www.husa.is": {
-  "checkedAt": "2026-12-31T20:12:41.385Z",
+  "checkedAt": "2027-01-01T01:40:45.381Z",
   "codes": [],
   "salePages": [
    "https://www.husa.is/utsala-arsins/",
@@ -85,7 +85,7 @@
   ]
  },
  "byko.is": {
-  "checkedAt": "2026-12-31T12:13:29.236Z",
+  "checkedAt": "2027-01-01T01:40:37.109Z",
   "codes": [],
   "salePages": [
    "https://byko.is/utsala",
@@ -93,7 +93,7 @@
   ]
  },
  "www.epal.is": {
-  "checkedAt": "2026-12-31T12:13:17.327Z",
+  "checkedAt": "2027-01-01T01:40:25.313Z",
   "codes": [],
   "salePages": [
    "https://www.epal.is/collections/tilbod",
@@ -102,7 +102,7 @@
   ]
  },
  "snuran.is": {
-  "checkedAt": "2026-12-31T12:12:46.285Z",
+  "checkedAt": "2027-01-01T01:39:57.736Z",
   "codes": [
    {
     "code": "ÚTSKRIFTIR",
@@ -118,17 +118,17 @@
   "salePages": []
  },
  "oskaskrin.is": {
-  "checkedAt": "2026-12-31T12:13:41.357Z",
+  "checkedAt": "2027-01-01T01:40:49.516Z",
   "codes": [],
   "salePages": []
  },
  "gjafabref.is": {
-  "checkedAt": "2026-12-31T12:13:40.495Z",
+  "checkedAt": "2027-01-01T01:40:52.857Z",
   "codes": [],
   "salePages": []
  },
  "hopkaup.is": {
-  "checkedAt": "2026-12-31T12:13:52.564Z",
+  "checkedAt": "2027-01-01T01:41:07.821Z",
   "codes": [],
   "salePages": [
    "https://hopkaup.is/oll-tilbod",
@@ -140,15 +140,15 @@
   ]
  },
  "brooksrunning.is": {
-  "checkedAt": "2026-12-31T20:12:40.206Z",
+  "checkedAt": "2027-01-01T01:40:57.221Z",
   "codes": [],
   "salePages": [
-   "https://brooksrunning.is/vara/hyperion-max-3-6",
-   "https://brooksrunning.is/vara/hyperion-elite-5-2",
-   "https://brooksrunning.is/vara/hyperion-max-3-5",
-   "https://brooksrunning.is/vara/movement-built-in-bra-tank-2",
-   "https://brooksrunning.is/vara/dash-short-printed",
-   "https://brooksrunning.is/vara/catamount-4-6"
+   "https://brooksrunning.is/vara/dash-short-sleeve-2",
+   "https://brooksrunning.is/vara/dash-short-sleeve",
+   "https://brooksrunning.is/vara/dash-2-in-1-short-2",
+   "https://brooksrunning.is/vara/dash-2-in-1-short",
+   "https://brooksrunning.is/vara/dash-tank",
+   "https://brooksrunning.is/vara/journey-hat-2"
   ]
  },
  "utilif.is": {
