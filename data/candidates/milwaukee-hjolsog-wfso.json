@@ -12,18 +12,14 @@
   "MW-4933493587",
   "FCS552-0"
  ],
- "searchedAt": "2026-12-31T20:43:14.663Z",
+ "searchedAt": "2027-01-02T00:38:45.273Z",
  "storesSearched": 62,
  "storesFailed": [
-  {
-   "domain": "lyfja.is",
-   "error": "HTTP 429"
-  },
   {
    "domain": "www.att.is",
    "error": "HTTP 403"
   }
  ],
- "seconds": 1393,
+ "seconds": 1391,
  "results": []
 }
