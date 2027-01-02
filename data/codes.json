@@ -1,13 +1,13 @@
 {
  "elko.is": {
-  "checkedAt": "2027-01-02T00:07:54.311Z",
+  "checkedAt": "2027-01-02T06:05:59.988Z",
   "codes": [],
   "salePages": [
    "https://elko.is/leit?q=%C3%A1%20tilbo%C3%B0i"
   ]
  },
  "kd.is": {
-  "checkedAt": "2027-01-01T18:09:06.261Z",
+  "checkedAt": "2027-01-02T06:05:57.962Z",
   "codes": [],
   "salePages": [
    "https://kd.is/category/30?pc_promo=3%20%C3%A1ra%20%C3%A1byrg%C3%B0"
@@ -19,26 +19,26 @@
   "salePages": []
  },
  "www.ormsson.is": {
-  "checkedAt": "2027-01-02T00:07:45.725Z",
+  "checkedAt": "2027-01-02T06:05:51.549Z",
   "codes": [],
   "salePages": []
  },
  "www.hagkaup.is": {
-  "checkedAt": "2027-01-01T18:09:12.920Z",
+  "checkedAt": "2027-01-02T06:06:03.344Z",
   "codes": [],
   "salePages": []
  },
  "heimkaup.is": {
-  "checkedAt": "2027-01-01T18:09:28.970Z",
+  "checkedAt": "2027-01-02T06:06:20.797Z",
   "codes": [],
   "salePages": [
-   "https://heimkaup.is/c/great-deals2-2719?showProducts=true?showProducts=true",
    "https://heimkaup.is/c/new-year-s-deals-11684?showProducts=true",
-   "https://heimkaup.is/c/clearance-sale-11706?showProducts=true"
+   "https://heimkaup.is/c/clearance-sale-11706?showProducts=true",
+   "https://heimkaup.is/c/great-deals1-2718?showProducts=true"
   ]
  },
  "www.tolvutek.is": {
-  "checkedAt": "2027-01-01T18:09:32.433Z",
+  "checkedAt": "2027-01-02T06:06:23.343Z",
   "codes": [
    {
     "code": "ÖLL",
@@ -56,12 +56,12 @@
   ]
  },
  "kokka.is": {
-  "checkedAt": "2027-01-01T18:09:29.331Z",
+  "checkedAt": "2027-01-02T06:06:17.710Z",
   "codes": [],
   "salePages": []
  },
  "www.ilva.is": {
-  "checkedAt": "2027-01-01T18:09:54.281Z",
+  "checkedAt": "2027-01-02T06:06:44.582Z",
   "codes": [],
   "salePages": [
    "https://www.ilva.is/tilbod/utsala/",
@@ -70,12 +70,12 @@
   ]
  },
  "hrim.is": {
-  "checkedAt": "2027-01-01T18:09:34.523Z",
+  "checkedAt": "2027-01-02T06:06:22.270Z",
   "codes": [],
   "salePages": []
  },
  "www.husa.is": {
-  "checkedAt": "2027-01-02T00:08:11.317Z",
+  "checkedAt": "2027-01-02T06:06:49.736Z",
   "codes": [],
   "salePages": [
    "https://www.husa.is/utsala-arsins/",
@@ -84,7 +84,7 @@
   ]
  },
  "byko.is": {
-  "checkedAt": "2027-01-01T18:09:58.532Z",
+  "checkedAt": "2027-01-02T06:06:50.917Z",
   "codes": [],
   "salePages": [
    "https://byko.is/utsala",
@@ -92,7 +92,7 @@
   ]
  },
  "www.epal.is": {
-  "checkedAt": "2027-01-01T18:09:53.045Z",
+  "checkedAt": "2027-01-02T06:06:41.539Z",
   "codes": [],
   "salePages": [
    "https://www.epal.is/collections/tilbod",
@@ -101,7 +101,7 @@
   ]
  },
  "snuran.is": {
-  "checkedAt": "2027-01-01T18:09:23.295Z",
+  "checkedAt": "2027-01-02T06:06:11.748Z",
   "codes": [
    {
     "code": "ÚTSKRIFTIR",
@@ -117,17 +117,17 @@
   "salePages": []
  },
  "oskaskrin.is": {
-  "checkedAt": "2027-01-01T18:10:10.611Z",
+  "checkedAt": "2027-01-02T06:07:01.463Z",
   "codes": [],
   "salePages": []
  },
  "gjafabref.is": {
-  "checkedAt": "2027-01-01T18:10:08.127Z",
+  "checkedAt": "2027-01-02T06:06:57.467Z",
   "codes": [],
   "salePages": []
  },
  "hopkaup.is": {
-  "checkedAt": "2027-01-01T18:10:26.349Z",
+  "checkedAt": "2027-01-02T06:07:15.782Z",
   "codes": [],
   "salePages": [
    "https://hopkaup.is/oll-tilbod",
@@ -139,7 +139,7 @@
   ]
  },
  "brooksrunning.is": {
-  "checkedAt": "2027-01-02T00:08:16.530Z",
+  "checkedAt": "2027-01-02T06:07:14.987Z",
   "codes": [],
   "salePages": [
    "https://brooksrunning.is/vara/dash-short-sleeve-2",
